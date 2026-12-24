@@ -28,7 +28,7 @@ Set `DATABASE_URL` in `.env`, for example `postgresql://aaheli_app:your-password
 
 The GitHub Actions workflow in `../.github/workflows/deploy-cloud-run.yml` runs tests on the `self-hosted-gcp` runner for pull requests and pushes to `sridev1`, then deploys after a successful push to that branch (or when run manually). The runner needs Node.js and the Google Cloud CLI with access to GitHub Actions OIDC. Images are built remotely with Google Cloud Build, so Docker does not need to run on the GitHub Actions runner.
 
-The workflow is configured for the `hello-cloud-run` service in project `project-28aa768c-1384-4854-bfe`, region `us-central1`. It pushes images to the `cloud-run-source-deploy` Artifact Registry repository. Create that Docker repository in `us-central1` if it does not already exist.
+The workflow is configured for the `hello-cloud-run` service in project `project-28aa768c-1384-4854-bfe`, region `us-central1`. It pushes images to the `cloud-run-source-deploy` Artifact Registry repository and stages source in `gs://project-28aa768c-1384-4854-bfe_cloudbuild/source`.
 
 Configure these optional GitHub repository **Actions variables**:
 
@@ -37,30 +37,32 @@ Configure these optional GitHub repository **Actions variables**:
 | `CLOUD_RUN_RUNTIME_SERVICE_ACCOUNT` | (Recommended) Service account used by the running Cloud Run service |
 | `CLOUD_RUN_SECRET_BINDINGS` | Comma-separated environment-to-Secret-Manager bindings; see below |
 
-Set up Workload Identity Federation between GitHub and Google Cloud, enable the Cloud Run, Cloud Build, Artifact Registry, IAM Credentials, and Secret Manager APIs, and create the Artifact Registry Docker repository in `GCP_REGION`. Grant the GitHub identity `roles/iam.workloadIdentityUser` on the deploy service account. Grant that service account `roles/cloudbuild.builds.editor`, `roles/serviceusage.serviceUsageConsumer`, and `roles/run.admin` on the project, plus `roles/iam.serviceAccountUser` on the runtime service account. Cloud Build also needs `roles/artifactregistry.writer` on the Artifact Registry repository.
+One-time GCP setup must be done by a project administrator. Enable the Cloud Run, Cloud Build, Artifact Registry, IAM Credentials, and Secret Manager APIs, create the Artifact Registry repository, and grant the required identities access. The workflow deployer needs `roles/iam.workloadIdentityUser` binding from GitHub, `roles/cloudbuild.builds.editor`, `roles/serviceusage.serviceUsageConsumer`, and `roles/run.admin` on the project, `roles/iam.serviceAccountUser` on the runtime service account, and bucket-scoped `roles/storage.objectAdmin` on the source bucket. The Cloud Build execution service account needs bucket-scoped `roles/storage.objectViewer` on the source bucket and repository-scoped `roles/artifactregistry.writer`. The runtime service account needs `roles/secretmanager.secretAccessor` on each secret used by the service.
 
-The workflow explicitly stages build source in `gs://project-28aa768c-1384-4854-bfe_cloudbuild/source`. Create the bucket if it does not exist, then grant the deploy service account `roles/storage.objectAdmin` on the bucket so `gcloud builds submit` can upload source. Run the bucket creation command only when the bucket is absent; run the IAM binding command either way. These commands require a project administrator:
+Run these commands as a project administrator. The latest build log confirms the default staging bucket exists. If the Artifact Registry repository already exists, skip its create command:
 
 ```powershell
 $projectId = "project-28aa768c-1384-4854-bfe"
 $deployer = "hello-cloud-run-deployer@$projectId.iam.gserviceaccount.com"
 $bucket = "gs://${projectId}_cloudbuild"
+$buildServiceAccount = "509404167458-compute@developer.gserviceaccount.com"
+$region = "us-central1"
 
+gcloud services enable cloudbuild.googleapis.com artifactregistry.googleapis.com run.googleapis.com iamcredentials.googleapis.com secretmanager.googleapis.com --project=$projectId
+gcloud artifacts repositories create cloud-run-source-deploy --repository-format=docker --location=$region --project=$projectId
 gcloud projects add-iam-policy-binding $projectId `
   --member="serviceAccount:$deployer" `
   --role="roles/serviceusage.serviceUsageConsumer"
 
-gcloud storage buckets create $bucket `
-  --project=$projectId `
-  --location="us-central1" `
-  --uniform-bucket-level-access
-
 gcloud storage buckets add-iam-policy-binding $bucket `
   --member="serviceAccount:$deployer" `
   --role="roles/storage.objectAdmin"
+
+gcloud artifacts repositories add-iam-policy-binding cloud-run-source-deploy --location=$region --project=$projectId --member="serviceAccount:$buildServiceAccount" --role="roles/artifactregistry.writer"
+gcloud storage buckets add-iam-policy-binding $bucket --member="serviceAccount:$buildServiceAccount" --role="roles/storage.objectViewer"
 ```
 
-Grant the runtime service account `roles/secretmanager.secretAccessor` on each secret used by the service.
+The Cloud Build execution account shown in the latest build error is `509404167458-compute@developer.gserviceaccount.com`. If `gcloud builds get-default-service-account --project=$projectId` reports a different account, use that account in the two Cloud Build IAM bindings above. Create the staging bucket only if it is absent. Grant the GitHub identity `roles/iam.workloadIdentityUser` on the deploy service account and grant the runtime service account `roles/secretmanager.secretAccessor` on each secret used by the service.
 
 Create Secret Manager secrets for the database URL and admin credentials, then set `CLOUD_RUN_SECRET_BINDINGS` to, for example:
 
