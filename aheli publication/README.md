@@ -60,6 +60,7 @@ gcloud storage buckets add-iam-policy-binding $bucket `
 
 gcloud artifacts repositories add-iam-policy-binding cloud-run-source-deploy --location=$region --project=$projectId --member="serviceAccount:$buildServiceAccount" --role="roles/artifactregistry.writer"
 gcloud storage buckets add-iam-policy-binding $bucket --member="serviceAccount:$buildServiceAccount" --role="roles/storage.objectViewer"
+gcloud projects add-iam-policy-binding $projectId --member="serviceAccount:$buildServiceAccount" --role="roles/logging.logWriter"
 ```
 
 The Cloud Build execution account shown in the latest build error is `509404167458-compute@developer.gserviceaccount.com`. If `gcloud builds get-default-service-account --project=$projectId` reports a different account, use that account in the two Cloud Build IAM bindings above. Create the staging bucket only if it is absent. Grant the GitHub identity `roles/iam.workloadIdentityUser` on the deploy service account and grant the runtime service account `roles/secretmanager.secretAccessor` on each secret used by the service.
