@@ -37,7 +37,30 @@ Configure these optional GitHub repository **Actions variables**:
 | `CLOUD_RUN_RUNTIME_SERVICE_ACCOUNT` | (Recommended) Service account used by the running Cloud Run service |
 | `CLOUD_RUN_SECRET_BINDINGS` | Comma-separated environment-to-Secret-Manager bindings; see below |
 
-Set up Workload Identity Federation between GitHub and Google Cloud, enable the Cloud Run, Cloud Build, Artifact Registry, IAM Credentials, and Secret Manager APIs, and create the Artifact Registry Docker repository in `GCP_REGION`. Grant the GitHub identity `roles/iam.workloadIdentityUser` on the deploy service account. Grant that service account `roles/cloudbuild.builds.editor`, `roles/run.admin`, and `roles/iam.serviceAccountUser` on the runtime service account. Grant the Cloud Build service account `roles/artifactregistry.writer` on the repository. Grant the runtime service account `roles/secretmanager.secretAccessor` on each secret used by the service.
+Set up Workload Identity Federation between GitHub and Google Cloud, enable the Cloud Run, Cloud Build, Artifact Registry, IAM Credentials, and Secret Manager APIs, and create the Artifact Registry Docker repository in `GCP_REGION`. Grant the GitHub identity `roles/iam.workloadIdentityUser` on the deploy service account. Grant that service account `roles/cloudbuild.builds.editor`, `roles/serviceusage.serviceUsageConsumer`, and `roles/run.admin` on the project, plus `roles/iam.serviceAccountUser` on the runtime service account. Cloud Build also needs `roles/artifactregistry.writer` on the Artifact Registry repository.
+
+When submitting source, Cloud Build stages it in `gs://PROJECT_ID_cloudbuild`. Create this bucket if it does not exist, then grant the deploy service account `roles/storage.objectAdmin` on it so `gcloud builds submit` can upload the source. For this project, run these commands as a project administrator:
+
+```powershell
+$projectId = "project-28aa768c-1384-4854-bfe"
+$deployer = "hello-cloud-run-deployer@$projectId.iam.gserviceaccount.com"
+$bucket = "gs://${projectId}_cloudbuild"
+
+gcloud storage buckets create $bucket `
+  --project=$projectId `
+  --location="us-central1" `
+  --uniform-bucket-level-access
+
+gcloud projects add-iam-policy-binding $projectId `
+  --member="serviceAccount:$deployer" `
+  --role="roles/serviceusage.serviceUsageConsumer"
+
+gcloud storage buckets add-iam-policy-binding $bucket `
+  --member="serviceAccount:$deployer" `
+  --role="roles/storage.objectAdmin"
+```
+
+Grant the runtime service account `roles/secretmanager.secretAccessor` on each secret used by the service.
 
 Create Secret Manager secrets for the database URL and admin credentials, then set `CLOUD_RUN_SECRET_BINDINGS` to, for example:
 
