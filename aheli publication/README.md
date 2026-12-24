@@ -26,7 +26,7 @@ Set `DATABASE_URL` in `.env`, for example `postgresql://aaheli_app:your-password
 
 ## Deploy to Google Cloud Run
 
-The GitHub Actions workflow in `../.github/workflows/deploy-cloud-run.yml` runs tests on GitHub-hosted runners for pull requests and pushes to `sridev1`, then deploys after a successful push to that branch (or when run manually). The deploy runner must have the `self-hosted-gcp` label, Docker, and access to GitHub Actions OIDC.
+The GitHub Actions workflow in `../.github/workflows/deploy-cloud-run.yml` runs tests on the `self-hosted-gcp` runner for pull requests and pushes to `sridev1`, then deploys after a successful push to that branch (or when run manually). The runner needs Node.js and the Google Cloud CLI with access to GitHub Actions OIDC. Images are built remotely with Google Cloud Build, so Docker does not need to run on the GitHub Actions runner.
 
 The workflow is configured for the `hello-cloud-run` service in project `project-28aa768c-1384-4854-bfe`, region `us-central1`. It pushes images to the `cloud-run-source-deploy` Artifact Registry repository. Create that Docker repository in `us-central1` if it does not already exist.
 
@@ -37,7 +37,7 @@ Configure these optional GitHub repository **Actions variables**:
 | `CLOUD_RUN_RUNTIME_SERVICE_ACCOUNT` | (Recommended) Service account used by the running Cloud Run service |
 | `CLOUD_RUN_SECRET_BINDINGS` | Comma-separated environment-to-Secret-Manager bindings; see below |
 
-Set up Workload Identity Federation between GitHub and Google Cloud, enable the Cloud Run, Artifact Registry, IAM Credentials, and Secret Manager APIs, and create the Artifact Registry Docker repository in `GCP_REGION`. Grant the GitHub identity `roles/iam.workloadIdentityUser` on the deploy service account. Grant that service account `roles/run.admin`, `roles/artifactregistry.writer` on the repository, and `roles/iam.serviceAccountUser` on the runtime service account. Grant the runtime service account `roles/secretmanager.secretAccessor` on each secret used by the service.
+Set up Workload Identity Federation between GitHub and Google Cloud, enable the Cloud Run, Cloud Build, Artifact Registry, IAM Credentials, and Secret Manager APIs, and create the Artifact Registry Docker repository in `GCP_REGION`. Grant the GitHub identity `roles/iam.workloadIdentityUser` on the deploy service account. Grant that service account `roles/cloudbuild.builds.editor`, `roles/run.admin`, and `roles/iam.serviceAccountUser` on the runtime service account. Grant the Cloud Build service account `roles/artifactregistry.writer` on the repository. Grant the runtime service account `roles/secretmanager.secretAccessor` on each secret used by the service.
 
 Create Secret Manager secrets for the database URL and admin credentials, then set `CLOUD_RUN_SECRET_BINDINGS` to, for example:
 

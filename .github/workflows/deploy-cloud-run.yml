@@ -50,14 +50,15 @@ jobs:
           workload_identity_provider: ${{ env.GCP_WORKLOAD_IDENTITY_PROVIDER }}
           service_account: ${{ env.GCP_SERVICE_ACCOUNT }}
       - uses: google-github-actions/setup-gcloud@v2
-      - name: Build and push image
+      - name: Build image with Cloud Build
         shell: bash
         run: |
           set -euo pipefail
           image="${GCP_REGION}-docker.pkg.dev/${GCP_PROJECT_ID}/${ARTIFACT_REGISTRY_REPOSITORY}/${CLOUD_RUN_SERVICE}:${GITHUB_SHA}"
-          gcloud auth configure-docker "${GCP_REGION}-docker.pkg.dev" --quiet
-          docker build --tag "$image" "aheli publication"
-          docker push "$image"
+          gcloud builds submit "aheli publication" \
+            --project="$GCP_PROJECT_ID" \
+            --region="$GCP_REGION" \
+            --tag="$image"
           echo "IMAGE=$image" >> "$GITHUB_ENV"
       - name: Deploy to Cloud Run
         shell: bash
