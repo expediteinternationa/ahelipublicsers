@@ -414,6 +414,21 @@ test("guest demo purchase is claimed after sign-in before the eBook can be read"
   t.after(() => new Promise((resolve, reject) => {
     server.close((error) => error ? reject(error) : resolve());
   }));
+  const sampleEbookPath = path.resolve(
+    process.env.EBOOK_DIR || path.resolve(__dirname, "..", "private-ebooks"),
+    getSampleEbookConfig().fileName
+  );
+  await fs.mkdir(path.dirname(sampleEbookPath), { recursive: true });
+  let createdSampleEbook = false;
+  try {
+    await fs.writeFile(sampleEbookPath, Buffer.from("%PDF-1.4\n"), { flag: "wx" });
+    createdSampleEbook = true;
+  } catch (error) {
+    if (error.code !== "EEXIST") throw error;
+  }
+  t.after(async () => {
+    if (createdSampleEbook) await fs.unlink(sampleEbookPath);
+  });
   const baseUrl = `http://127.0.0.1:${server.address().port}`;
   const ebooksResponse = await fetch(`${baseUrl}/api/ebooks`);
   const ebooks = await ebooksResponse.json();
