@@ -56,12 +56,53 @@ jobs:
         run: |
           set -euo pipefail
           image="${GCP_REGION}-docker.pkg.dev/${GCP_PROJECT_ID}/${ARTIFACT_REGISTRY_REPOSITORY}/${CLOUD_RUN_SERVICE}:${GITHUB_SHA}"
-          gcloud builds submit "aheli publication" \
+          build_id="$(gcloud builds submit "aheli publication" \
             --project="$GCP_PROJECT_ID" \
             --region="$GCP_REGION" \
             --gcs-source-staging-dir="$CLOUD_BUILD_SOURCE_STAGING_DIR" \
-            --tag="$image"
-          echo "IMAGE=$image" >> "$GITHUB_ENV"
+            --tag="$image" \
+            --async \
+            --format='value(id)')"
+          if [[ -z "$build_id" ]]; then
+            echo "Cloud Build did not return a build ID." >&2
+            exit 1
+          fi
+
+          echo "Cloud Build ID: $build_id"
+          deadline=$((SECONDS + 1800))
+          while (( SECONDS < deadline )); do
+            build_status="$(gcloud builds describe "$build_id" \
+              --project="$GCP_PROJECT_ID" \
+              --region="$GCP_REGION" \
+              --format='value(status)')"
+            case "$build_status" in
+              SUCCESS)
+                echo "IMAGE=$image" >> "$GITHUB_ENV"
+                exit 0
+                ;;
+              QUEUED|WORKING|PENDING)
+                sleep 5
+                ;;
+              FAILURE|INTERNAL_ERROR|TIMEOUT|CANCELLED|EXPIRED)
+                log_url="$(gcloud builds describe "$build_id" \
+                  --project="$GCP_PROJECT_ID" \
+                  --region="$GCP_REGION" \
+                  --format='value(logUrl)')"
+                echo "Cloud Build $build_id finished with status $build_status." >&2
+                if [[ -n "$log_url" ]]; then
+                  echo "Build logs: $log_url" >&2
+                fi
+                exit 1
+                ;;
+              *)
+                echo "Unexpected Cloud Build status: $build_status" >&2
+                exit 1
+                ;;
+            esac
+          done
+
+          echo "Timed out waiting for Cloud Build $build_id." >&2
+          exit 1
       - name: Deploy to Cloud Run
         shell: bash
         run: |
