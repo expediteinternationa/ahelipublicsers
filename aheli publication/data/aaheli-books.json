@@ -1,0 +1,6036 @@
+[
+  {
+    "id": "pathakrome-bhasar-bistriti",
+    "title": {
+      "en": "PATHAKROME BHASAR BISTRITI",
+      "bn": "PATHAKROME BHASAR BISTRITI"
+    },
+    "author": {
+      "en": "Dr.Birbal Saha,Sambhunath Maji",
+      "bn": "Dr.Birbal Saha,Sambhunath Maji"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 210,
+    "price": 200,
+    "sections": [
+      "sale",
+      "featured"
+    ],
+    "semester": 1,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-389.jpeg",
+    "motif": "✳",
+    "sourceId": 389
+  },
+  {
+    "id": "proshnotore-samagra-shikkhabigyan",
+    "title": {
+      "en": "PROSHNOTORE SAMAGRA SHIKKHABIGYAN",
+      "bn": "PROSHNOTORE SAMAGRA SHIKKHABIGYAN"
+    },
+    "author": {
+      "en": "DR.PRANAB BARMAN ,DR.NEPAL PARAMANIK",
+      "bn": "DR.PRANAB BARMAN ,DR.NEPAL PARAMANIK"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 690,
+    "price": 656,
+    "sections": [
+      "new-arrivals",
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-388.jpeg",
+    "motif": "☼",
+    "sourceId": 388
+  },
+  {
+    "id": "wbssc-slst-etihas-scanner",
+    "title": {
+      "en": "WBSSC SLST ETIHAS SCANNER(HONS./PG)",
+      "bn": "WBSSC SLST ETIHAS SCANNER(HONS./PG)"
+    },
+    "author": {
+      "en": "SANDIPAN GANGULI",
+      "bn": "SANDIPAN GANGULI"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 620,
+    "price": 527,
+    "sections": [
+      "new-arrivals",
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-387.jpeg",
+    "motif": "◉",
+    "sourceId": 387
+  },
+  {
+    "id": "pathakrome-chorccha",
+    "title": {
+      "en": "Pathakrome Chorccha",
+      "bn": "Pathakrome Chorccha"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda, Dr. Sahin Sahari",
+      "bn": "Dr. Binayak Chanda, Dr. Sahin Sahari"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 290,
+    "price": 276,
+    "sections": [
+      "new-arrivals",
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-386.jpeg",
+    "motif": "❋",
+    "sourceId": 386
+  },
+  {
+    "id": "tet-primary-upper-primary",
+    "title": {
+      "en": "TET SCANNER SISHUBIKASH O PEDAGOGY (Primary+Upper Primary) Edition:2026",
+      "bn": "TET SCANNER SISHUBIKASH O PEDAGOGY (Primary+Upper Primary) Edition:2026"
+    },
+    "author": {
+      "en": "EDITED BY A GROUP OF PROFESSORS",
+      "bn": "EDITED BY A GROUP OF PROFESSORS"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 680,
+    "price": 578,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-385.webp",
+    "motif": "✿",
+    "sourceId": 385
+  },
+  {
+    "id": "wbssc-group-c-d",
+    "title": {
+      "en": "WBSSC GROUP C GROUP D SCANNER WITH SUGGESTIVE PRACTICE SETS",
+      "bn": "WBSSC GROUP C GROUP D SCANNER WITH SUGGESTIVE PRACTICE SETS"
+    },
+    "author": {
+      "en": "EDITED BY A GROUP OF EXPERTS",
+      "bn": "EDITED BY A GROUP OF EXPERTS"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 540,
+    "price": 459,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-384.jpeg",
+    "motif": "✧",
+    "sourceId": 384
+  },
+  {
+    "id": "bed-success-method-2",
+    "title": {
+      "en": "B.Ed Success Master Method (II)",
+      "bn": "B.Ed Success Master Method (II)"
+    },
+    "author": {
+      "en": "Anindita Ghosh",
+      "bn": "Anindita Ghosh"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 260,
+    "price": 247,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-383.jpg",
+    "motif": "✳",
+    "sourceId": 383
+  },
+  {
+    "id": "upper-primary-tet-english",
+    "title": {
+      "en": "Upper Primary TET English Success Master",
+      "bn": "Upper Primary TET English Success Master"
+    },
+    "author": {
+      "en": "Group Of Professors",
+      "bn": "Group Of Professors"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 320,
+    "price": 272,
+    "sections": [
+      "new-arrivals",
+      "sale"
+    ],
+    "semester": null,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-382.jpg",
+    "motif": "☼",
+    "sourceId": 382
+  },
+  {
+    "id": "bed-success-semester-4",
+    "title": {
+      "en": "B.Ed Success Master Semester IV",
+      "bn": "B.Ed Success Master Semester IV"
+    },
+    "author": {
+      "en": "Asim Kr Mahanti & Debabrata Sarkar",
+      "bn": "Asim Kr Mahanti & Debabrata Sarkar"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 530,
+    "price": 504,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-381.jpeg",
+    "motif": "◉",
+    "sourceId": 381
+  },
+  {
+    "id": "bed-scanner-semester-4-bengali",
+    "title": {
+      "en": "B.Ed Scanner (Sem -IV) Bengali Version 2026",
+      "bn": "B.Ed Scanner (Sem -IV) Bengali Version 2026"
+    },
+    "author": {
+      "en": "a Group Of Professors",
+      "bn": "a Group Of Professors"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 590,
+    "price": 561,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-380.jpeg",
+    "motif": "❋",
+    "sourceId": 380
+  },
+  {
+    "id": "environmental-population-education",
+    "title": {
+      "en": "ENVIRONMENTAL AND POPULATION EDUCATION (With Success Master) - Semester-IV,Course-XI",
+      "bn": "ENVIRONMENTAL AND POPULATION EDUCATION (With Success Master) - Semester-IV,Course-XI"
+    },
+    "author": {
+      "en": "Sanjoy Dutta",
+      "bn": "Sanjoy Dutta"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 360,
+    "price": 342,
+    "sections": [
+      "daily-deals",
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-379.jpg",
+    "motif": "✿",
+    "sourceId": 379
+  },
+  {
+    "id": "work-vocational-education",
+    "title": {
+      "en": "WORK AND VOCATIONAL EDUCATION(With Success Master)Semester-IV,Course-XI",
+      "bn": "WORK AND VOCATIONAL EDUCATION(With Success Master)Semester-IV,Course-XI"
+    },
+    "author": {
+      "en": "Dr. Bhabesh Pramanik",
+      "bn": "Dr. Bhabesh Pramanik"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 360,
+    "price": 342,
+    "sections": [
+      "daily-deals",
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-378.jpeg",
+    "motif": "✧",
+    "sourceId": 378
+  },
+  {
+    "id": "guidance-counselling",
+    "title": {
+      "en": "GUIDANCE AND COUNSELLING(With Success Master)Semester-IV,Course-XI",
+      "bn": "GUIDANCE AND COUNSELLING(With Success Master)Semester-IV,Course-XI"
+    },
+    "author": {
+      "en": "Dr. Rakheebrita Biswas, Aabriti Sharma",
+      "bn": "Dr. Rakheebrita Biswas, Aabriti Sharma"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 360,
+    "price": 342,
+    "sections": [
+      "daily-deals",
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-377.jpeg",
+    "motif": "✳",
+    "sourceId": 377
+  },
+  {
+    "id": "peace-value-education",
+    "title": {
+      "en": "PEACE AND VALUE EDUCATION(With Success Master)Semester-IV,Course-XI",
+      "bn": "PEACE AND VALUE EDUCATION(With Success Master)Semester-IV,Course-XI"
+    },
+    "author": {
+      "en": "Sumantra Chakraborty , Dr. Binayak Chanda",
+      "bn": "Sumantra Chakraborty , Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 230,
+    "price": 219,
+    "sections": [
+      "daily-deals",
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-376.jpeg",
+    "motif": "☼",
+    "sourceId": 376
+  },
+  {
+    "id": "yoga-education-semester-4",
+    "title": {
+      "en": "YOGA EDUCATION(With Success Master)Semester-IV,Course-XI",
+      "bn": "YOGA EDUCATION(With Success Master)Semester-IV,Course-XI"
+    },
+    "author": {
+      "en": "Dr. Rajib Mondal , Dr. Pranati Mistry",
+      "bn": "Dr. Rajib Mondal , Dr. Pranati Mistry"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 260,
+    "price": 247,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-375.jpeg",
+    "motif": "◉",
+    "sourceId": 375
+  },
+  {
+    "id": "yoga-self-understanding",
+    "title": {
+      "en": "Yoga Education : Self Understanding and Development EPC-4",
+      "bn": "Yoga Education : Self Understanding and Development EPC-4"
+    },
+    "author": {
+      "en": "Safiqul Hassan",
+      "bn": "Safiqul Hassan"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 230,
+    "price": 219,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-374.jpg",
+    "motif": "❋",
+    "sourceId": 374
+  },
+  {
+    "id": "critical-understanding-ict",
+    "title": {
+      "en": "Critical Understanding Of ICT",
+      "bn": "Critical Understanding Of ICT"
+    },
+    "author": {
+      "en": "Dibesh Kr. Dey",
+      "bn": "Dibesh Kr. Dey"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 270,
+    "price": 257,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-373.jpg",
+    "motif": "✿",
+    "sourceId": 373
+  },
+  {
+    "id": "creating-inclusive-school",
+    "title": {
+      "en": "Creating an Inclusive School (Sem - IV)",
+      "bn": "Creating an Inclusive School (Sem - IV)"
+    },
+    "author": {
+      "en": "Dr. Md. Jamal Uddin",
+      "bn": "Dr. Md. Jamal Uddin"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 320,
+    "price": 304,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-372.jpg",
+    "motif": "✧",
+    "sourceId": 372
+  },
+  {
+    "id": "knowledge-curriculum-semester-4",
+    "title": {
+      "en": "Knowledge and Curriculum Sem - IV",
+      "bn": "Knowledge and Curriculum Sem - IV"
+    },
+    "author": {
+      "en": "Dr. Sujit Pal, Koyel Kundu , Sourovi Thakuri",
+      "bn": "Dr. Sujit Pal, Koyel Kundu , Sourovi Thakuri"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 210,
+    "price": 200,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-371.jpg",
+    "motif": "✳",
+    "sourceId": 371
+  },
+  {
+    "id": "gender-school-society",
+    "title": {
+      "en": "Gender , School and Society (Sem -IV)",
+      "bn": "Gender , School and Society (Sem -IV)"
+    },
+    "author": {
+      "en": "Palash Das , Sourovi Thakur",
+      "bn": "Palash Das , Sourovi Thakur"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 170,
+    "price": 162,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-370.jpg",
+    "motif": "☼",
+    "sourceId": 370
+  },
+  {
+    "id": "aaheli-369",
+    "title": {
+      "en": "B.Ed Practicum Ruprekha",
+      "bn": "B.Ed Practicum Ruprekha"
+    },
+    "author": {
+      "en": "Dr. Chandan Adhikary",
+      "bn": "Dr. Chandan Adhikary"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 300,
+    "price": 285,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-369.jpg",
+    "motif": "◉",
+    "sourceId": 369
+  },
+  {
+    "id": "aaheli-368",
+    "title": {
+      "en": "Jogsikkha : Attaupalabdhi O Bikash",
+      "bn": "Jogsikkha : Attaupalabdhi O Bikash"
+    },
+    "author": {
+      "en": "Dr. Sujit Pal, Dr. Uday Sankar Kabiraj , Abhijit Pandit",
+      "bn": "Dr. Sujit Pal, Dr. Uday Sankar Kabiraj , Abhijit Pandit"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 200,
+    "price": 190,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-368.jpg",
+    "motif": "❋",
+    "sourceId": 368
+  },
+  {
+    "id": "aaheli-367",
+    "title": {
+      "en": "Swastho O Sarirsikkha(With Scanner)Semester-IV,Course-XI",
+      "bn": "Swastho O Sarirsikkha(With Scanner)Semester-IV,Course-XI"
+    },
+    "author": {
+      "en": "Dr. Sudip Sundar Das, Sekh Sah Alam, Sunanda Bishnu, Abhijit Pandit",
+      "bn": "Dr. Sudip Sundar Das, Sekh Sah Alam, Sunanda Bishnu, Abhijit Pandit"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 300,
+    "price": 285,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-367.jpeg",
+    "motif": "✿",
+    "sourceId": 367
+  },
+  {
+    "id": "aaheli-366",
+    "title": {
+      "en": "Jog Sikkha (With Scanner)Semester-IV,Course-XI",
+      "bn": "Jog Sikkha (With Scanner)Semester-IV,Course-XI"
+    },
+    "author": {
+      "en": "Safikul Hasan",
+      "bn": "Safikul Hasan"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 170,
+    "price": 162,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-366.jpeg",
+    "motif": "✧",
+    "sourceId": 366
+  },
+  {
+    "id": "aaheli-365",
+    "title": {
+      "en": "Poribesh Sikkha O Janasikkha (With Scanner)Semester-IV,Course-XI",
+      "bn": "Poribesh Sikkha O Janasikkha (With Scanner)Semester-IV,Course-XI"
+    },
+    "author": {
+      "en": "Dr. Sujit Pal, Dr. Parimal Sarkar",
+      "bn": "Dr. Sujit Pal, Dr. Parimal Sarkar"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 310,
+    "price": 295,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-365.jpeg",
+    "motif": "✳",
+    "sourceId": 365
+  },
+  {
+    "id": "aaheli-364",
+    "title": {
+      "en": "Karmosikkha O Brittisikkha (With Scanner)Semester-IV,Course-XI",
+      "bn": "Karmosikkha O Brittisikkha (With Scanner)Semester-IV,Course-XI"
+    },
+    "author": {
+      "en": "Dr. Jayanta Choudhury",
+      "bn": "Dr. Jayanta Choudhury"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 390,
+    "price": 371,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-364.jpg",
+    "motif": "☼",
+    "sourceId": 364
+  },
+  {
+    "id": "aaheli-363",
+    "title": {
+      "en": "Tattha O Jogajog Projukti Ruprekha (Critical Understanding Of ICT) EPC-3",
+      "bn": "Tattha O Jogajog Projukti Ruprekha (Critical Understanding Of ICT) EPC-3"
+    },
+    "author": {
+      "en": "Dr. Biswajit Sen , Dibesh Kumar Dey",
+      "bn": "Dr. Biswajit Sen , Dibesh Kumar Dey"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 260,
+    "price": 247,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-363.jpg",
+    "motif": "◉",
+    "sourceId": 363
+  },
+  {
+    "id": "aaheli-362",
+    "title": {
+      "en": "Santi O Mullobodher Sikkha (With Scanner)Semester-IV,Course-XI",
+      "bn": "Santi O Mullobodher Sikkha (With Scanner)Semester-IV,Course-XI"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda",
+      "bn": "Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 320,
+    "price": 304,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-362.jpg",
+    "motif": "❋",
+    "sourceId": 362
+  },
+  {
+    "id": "aaheli-361",
+    "title": {
+      "en": "Antarbhuktimulak Vidyalaya Sangathan ( Creating an Inclusive School) Sem - IV",
+      "bn": "Antarbhuktimulak Vidyalaya Sangathan ( Creating an Inclusive School) Sem - IV"
+    },
+    "author": {
+      "en": "Dr. Urmi Chakraborty",
+      "bn": "Dr. Urmi Chakraborty"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 210,
+    "price": 200,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-361.jpg",
+    "motif": "✿",
+    "sourceId": 361
+  },
+  {
+    "id": "aaheli-360",
+    "title": {
+      "en": "Progya O Pathakrom ( Knowledge And Curriculum) Sem - IV",
+      "bn": "Progya O Pathakrom ( Knowledge And Curriculum) Sem - IV"
+    },
+    "author": {
+      "en": "Dr. Tarini Halder , Dr. Santosh Mukherjee",
+      "bn": "Dr. Tarini Halder , Dr. Santosh Mukherjee"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 250,
+    "price": 238,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-360.jpg",
+    "motif": "✧",
+    "sourceId": 360
+  },
+  {
+    "id": "aaheli-359",
+    "title": {
+      "en": "Lingo Prosange Vidyalaya O Samaj ( Gender,School And Society) Sem - IV",
+      "bn": "Lingo Prosange Vidyalaya O Samaj ( Gender,School And Society) Sem - IV"
+    },
+    "author": {
+      "en": "Dr. Dulal Mukhapadhay , Dr. Uday Sankar Kabiraj, Dr. Tarini Halder",
+      "bn": "Dr. Dulal Mukhapadhay , Dr. Uday Sankar Kabiraj, Dr. Tarini Halder"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 250,
+    "price": 238,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-359.jpg",
+    "motif": "✳",
+    "sourceId": 359
+  },
+  {
+    "id": "aaheli-358",
+    "title": {
+      "en": "Nirdesana O Paramarsodan (Guidance And Counselling) Sem - IV",
+      "bn": "Nirdesana O Paramarsodan (Guidance And Counselling) Sem - IV"
+    },
+    "author": {
+      "en": "Dr. Mahua Bandhu(Chatterjee) , Rakesh Mukherjee",
+      "bn": "Dr. Mahua Bandhu(Chatterjee) , Rakesh Mukherjee"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 320,
+    "price": 304,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-358.jpeg",
+    "motif": "☼",
+    "sourceId": 358
+  },
+  {
+    "id": "aaheli-357",
+    "title": {
+      "en": "Nirdesona O Paramarshodan (Guidance O Counselling) Sem -IV",
+      "bn": "Nirdesona O Paramarshodan (Guidance O Counselling) Sem -IV"
+    },
+    "author": {
+      "en": "Kakali Mukhpadhya",
+      "bn": "Kakali Mukhpadhya"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 260,
+    "price": 247,
+    "sections": [
+      "sale"
+    ],
+    "semester": 4,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-357.jpg",
+    "motif": "◉",
+    "sourceId": 357
+  },
+  {
+    "id": "bed-english-method-semester-3",
+    "title": {
+      "en": "B.Ed. English Success Master (Method) Sem- III",
+      "bn": "B.Ed. English Success Master (Method) Sem- III"
+    },
+    "author": {
+      "en": "Asim Kr Mahanti & Debabrata Sarkar",
+      "bn": "Asim Kr Mahanti & Debabrata Sarkar"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 240,
+    "price": 228,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": 3,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-356.jpg",
+    "motif": "❋",
+    "sourceId": 356
+  },
+  {
+    "id": "bed-bangla-method-semester-3",
+    "title": {
+      "en": "B.Ed. Bangla Scanner (Method) Sem - III",
+      "bn": "B.Ed. Bangla Scanner (Method) Sem - III"
+    },
+    "author": {
+      "en": "Asim Kr Mahanti & Debabrata Sarkar",
+      "bn": "Asim Kr Mahanti & Debabrata Sarkar"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 160,
+    "price": 152,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-355.jpg",
+    "motif": "✿",
+    "sourceId": 355
+  },
+  {
+    "id": "aaheli-354",
+    "title": {
+      "en": "B.Ed. Etihas Scanner Sem - III",
+      "bn": "B.Ed. Etihas Scanner Sem - III"
+    },
+    "author": {
+      "en": "ASIM KR MAHANTI & DEBABRATA SARKAR",
+      "bn": "ASIM KR MAHANTI & DEBABRATA SARKAR"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-354.jpg",
+    "motif": "✧",
+    "sourceId": 354
+  },
+  {
+    "id": "aaheli-353",
+    "title": {
+      "en": "B.Ed. Education Scanner",
+      "bn": "B.Ed. Education Scanner"
+    },
+    "author": {
+      "en": "Dr. Rajib Mondal , Dr. Pronati Mistry",
+      "bn": "Dr. Rajib Mondal , Dr. Pronati Mistry"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 150,
+    "price": 143,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-353.jpg",
+    "motif": "✳",
+    "sourceId": 353
+  },
+  {
+    "id": "aaheli-352",
+    "title": {
+      "en": "B.Ed. Jibonbigyan Scanner Sem - III",
+      "bn": "B.Ed. Jibonbigyan Scanner Sem - III"
+    },
+    "author": {
+      "en": "Dr. Rakheebrita Biswas",
+      "bn": "Dr. Rakheebrita Biswas"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 230,
+    "price": 219,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-352.jpg",
+    "motif": "☼",
+    "sourceId": 352
+  },
+  {
+    "id": "aaheli-351",
+    "title": {
+      "en": "B.Ed. Bhugol Scanner Sem - III",
+      "bn": "B.Ed. Bhugol Scanner Sem - III"
+    },
+    "author": {
+      "en": "Suchita Mondal",
+      "bn": "Suchita Mondal"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 210,
+    "price": 200,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-351.jpg",
+    "motif": "◉",
+    "sourceId": 351
+  },
+  {
+    "id": "aaheli-350",
+    "title": {
+      "en": "School Internship Sem - III ( Beng)",
+      "bn": "School Internship Sem - III ( Beng)"
+    },
+    "author": {
+      "en": "Dr. Dulal Mukhapadhay , Dr. Uday Sankar Kabiraj",
+      "bn": "Dr. Dulal Mukhapadhay , Dr. Uday Sankar Kabiraj"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 150,
+    "price": 143,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-350.jpg",
+    "motif": "❋",
+    "sourceId": 350
+  },
+  {
+    "id": "aaheli-349",
+    "title": {
+      "en": "Bigyan Sikkhaner Paddhoti O Prayog ( Bhoutobigyan) Sem - III",
+      "bn": "Bigyan Sikkhaner Paddhoti O Prayog ( Bhoutobigyan) Sem - III"
+    },
+    "author": {
+      "en": "Dr. subhash Ch Bhat , Dr. Protap KR Jana",
+      "bn": "Dr. subhash Ch Bhat , Dr. Protap KR Jana"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 220,
+    "price": 209,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-349.jpg",
+    "motif": "✿",
+    "sourceId": 349
+  },
+  {
+    "id": "aaheli-348",
+    "title": {
+      "en": "Bigyan Sikkhaner Paddhoti O Prayog ( Jiban Bigyan) Sem - III",
+      "bn": "Bigyan Sikkhaner Paddhoti O Prayog ( Jiban Bigyan) Sem - III"
+    },
+    "author": {
+      "en": "Dr. Debiprosad Nag Choudhury, Dr. Sujit Pal, Amlan Ganguly, Dr. Mita Howlader",
+      "bn": "Dr. Debiprosad Nag Choudhury, Dr. Sujit Pal, Amlan Ganguly, Dr. Mita Howlader"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 200,
+    "price": 190,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-348.jpg",
+    "motif": "✧",
+    "sourceId": 348
+  },
+  {
+    "id": "aaheli-347",
+    "title": {
+      "en": "Samajbigyan Sikkhan : Tatta O Prayog ( Sikkhabigyan) Sem - III",
+      "bn": "Samajbigyan Sikkhan : Tatta O Prayog ( Sikkhabigyan) Sem - III"
+    },
+    "author": {
+      "en": "Dr. Dulal Mukhapadhay , Dr. Uday Sankar Kabiraj",
+      "bn": "Dr. Dulal Mukhapadhay , Dr. Uday Sankar Kabiraj"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 210,
+    "price": 200,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-347.jpg",
+    "motif": "✳",
+    "sourceId": 347
+  },
+  {
+    "id": "aaheli-346",
+    "title": {
+      "en": "Samajbigyan Sikkhaner Paddhoti O Koushal (Darshon O Tarkabidya) Sem - III",
+      "bn": "Samajbigyan Sikkhaner Paddhoti O Koushal (Darshon O Tarkabidya) Sem - III"
+    },
+    "author": {
+      "en": "Kakali Mukhpadhya",
+      "bn": "Kakali Mukhpadhya"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 260,
+    "price": 247,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-346.jpg",
+    "motif": "☼",
+    "sourceId": 346
+  },
+  {
+    "id": "aaheli-345",
+    "title": {
+      "en": "Samajbigyan Sikkhaner Paddhoti O Koushal ( Bhugol) Sem - III",
+      "bn": "Samajbigyan Sikkhaner Paddhoti O Koushal ( Bhugol) Sem - III"
+    },
+    "author": {
+      "en": "Dr. Jayarati Dasgupta",
+      "bn": "Dr. Jayarati Dasgupta"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 210,
+    "price": 200,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-345.jpg",
+    "motif": "◉",
+    "sourceId": 345
+  },
+  {
+    "id": "aaheli-344",
+    "title": {
+      "en": "Samajbigyan Sikkhaner Padhoti O Koushal ( Etihas)",
+      "bn": "Samajbigyan Sikkhaner Padhoti O Koushal ( Etihas)"
+    },
+    "author": {
+      "en": "Goutam Kr Biswas",
+      "bn": "Goutam Kr Biswas"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 270,
+    "price": 257,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-344.jpg",
+    "motif": "❋",
+    "sourceId": 344
+  },
+  {
+    "id": "aaheli-342",
+    "title": {
+      "en": "Samajbigyan Sikkhaner Padhoti O Koushal ( Etihas) Sem - III",
+      "bn": "Samajbigyan Sikkhaner Padhoti O Koushal ( Etihas) Sem - III"
+    },
+    "author": {
+      "en": "Tarini Halder",
+      "bn": "Tarini Halder"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 200,
+    "price": 190,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-342.jpg",
+    "motif": "✿",
+    "sourceId": 342
+  },
+  {
+    "id": "aaheli-341",
+    "title": {
+      "en": "Gonit Sikkhaner Adhunik Koushal (Gonit) Sem- III",
+      "bn": "Gonit Sikkhaner Adhunik Koushal (Gonit) Sem- III"
+    },
+    "author": {
+      "en": "Dr. Subir Sen",
+      "bn": "Dr. Subir Sen"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 260,
+    "price": 247,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-341.jpg",
+    "motif": "✧",
+    "sourceId": 341
+  },
+  {
+    "id": "aaheli-340",
+    "title": {
+      "en": "Bhasa Sikkhoner Paddhati O Prayog (Sanaskrit) Sem - III",
+      "bn": "Bhasa Sikkhoner Paddhati O Prayog (Sanaskrit) Sem - III"
+    },
+    "author": {
+      "en": "Gita Das, Nibedita Choudhury",
+      "bn": "Gita Das, Nibedita Choudhury"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 320,
+    "price": 304,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-340.jpg",
+    "motif": "✳",
+    "sourceId": 340
+  },
+  {
+    "id": "aaheli-339",
+    "title": {
+      "en": "Bhasa Sikkhoner Paddhati O Prayog (Bangla) Sem - III",
+      "bn": "Bhasa Sikkhoner Paddhati O Prayog (Bangla) Sem - III"
+    },
+    "author": {
+      "en": "Dr. Sujata Raha, Baishali Basu",
+      "bn": "Dr. Sujata Raha, Baishali Basu"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 290,
+    "price": 276,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-339.jpg",
+    "motif": "☼",
+    "sourceId": 339
+  },
+  {
+    "id": "aaheli-338",
+    "title": {
+      "en": "Pedagogy Of Social Science Teaching ( Political Science) Sem- III",
+      "bn": "Pedagogy Of Social Science Teaching ( Political Science) Sem- III"
+    },
+    "author": {
+      "en": "Dr. Mintu Halder",
+      "bn": "Dr. Mintu Halder"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 250,
+    "price": 238,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-338.jpg",
+    "motif": "◉",
+    "sourceId": 338
+  },
+  {
+    "id": "aaheli-337",
+    "title": {
+      "en": "Pedagogy Of Social Science Teaching (History) Sem - III",
+      "bn": "Pedagogy Of Social Science Teaching (History) Sem - III"
+    },
+    "author": {
+      "en": "Suchita Mondal",
+      "bn": "Suchita Mondal"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 200,
+    "price": 190,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-337.jpg",
+    "motif": "❋",
+    "sourceId": 337
+  },
+  {
+    "id": "aaheli-336",
+    "title": {
+      "en": "Petagogy Of Social Science Teaching ( Geography ) Sem - III",
+      "bn": "Petagogy Of Social Science Teaching ( Geography ) Sem - III"
+    },
+    "author": {
+      "en": "Dr. Abhishek Bhattacharyya",
+      "bn": "Dr. Abhishek Bhattacharyya"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 170,
+    "price": 162,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-336.jpg",
+    "motif": "✿",
+    "sourceId": 336
+  },
+  {
+    "id": "aaheli-335",
+    "title": {
+      "en": "Pedagogy Of Language Teaching (English) III",
+      "bn": "Pedagogy Of Language Teaching (English) III"
+    },
+    "author": {
+      "en": "Sudhakar Sardar",
+      "bn": "Sudhakar Sardar"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 290,
+    "price": 276,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-335.jpg",
+    "motif": "✧",
+    "sourceId": 335
+  },
+  {
+    "id": "aaheli-334",
+    "title": {
+      "en": "Pedagogy Of Science Teaching (Physical Science) Sem - III",
+      "bn": "Pedagogy Of Science Teaching (Physical Science) Sem - III"
+    },
+    "author": {
+      "en": "Dr. Md. Jamal Uddin",
+      "bn": "Dr. Md. Jamal Uddin"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 220,
+    "price": 209,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-334.jpg",
+    "motif": "✳",
+    "sourceId": 334
+  },
+  {
+    "id": "aaheli-333",
+    "title": {
+      "en": "Pedagogy Of Social Science Teaching (Education) Sem - III",
+      "bn": "Pedagogy Of Social Science Teaching (Education) Sem - III"
+    },
+    "author": {
+      "en": "Sharmila Dutta , Indira Nath",
+      "bn": "Sharmila Dutta , Indira Nath"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 220,
+    "price": 209,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-333.jpg",
+    "motif": "☼",
+    "sourceId": 333
+  },
+  {
+    "id": "aaheli-332",
+    "title": {
+      "en": "Pedagogy Of Science Teaching (Life Science) Sem- III",
+      "bn": "Pedagogy Of Science Teaching (Life Science) Sem- III"
+    },
+    "author": {
+      "en": "Dr. Rakheebrita Biswas",
+      "bn": "Dr. Rakheebrita Biswas"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 320,
+    "price": 304,
+    "sections": [
+      "sale"
+    ],
+    "semester": 3,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-332.jpg",
+    "motif": "◉",
+    "sourceId": 332
+  },
+  {
+    "id": "aaheli-319",
+    "title": {
+      "en": "Sikkhamulak Charcha (Education Studies)",
+      "bn": "Sikkhamulak Charcha (Education Studies)"
+    },
+    "author": {
+      "en": "Dr. Udaysankar Kaburaj , Dibesh Kr Dey, Pintu Sinha",
+      "bn": "Dr. Udaysankar Kaburaj , Dibesh Kr Dey, Pintu Sinha"
+    },
+    "category": {
+      "en": "M.Ed",
+      "bn": "এম.এড"
+    },
+    "mrp": 220,
+    "price": 209,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-319.jpg",
+    "motif": "❋",
+    "sourceId": 319
+  },
+  {
+    "id": "aaheli-318",
+    "title": {
+      "en": "Sikkhar Oitihasik , Rajnoitik O Arthanoitik Prekkhapat",
+      "bn": "Sikkhar Oitihasik , Rajnoitik O Arthanoitik Prekkhapat"
+    },
+    "author": {
+      "en": "Dr. Udaysankar Kaburaj , Dibesh Kr Dey, Pintu Sinha",
+      "bn": "Dr. Udaysankar Kaburaj , Dibesh Kr Dey, Pintu Sinha"
+    },
+    "category": {
+      "en": "M.Ed",
+      "bn": "এম.এড"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-318.jpg",
+    "motif": "✿",
+    "sourceId": 318
+  },
+  {
+    "id": "aaheli-317",
+    "title": {
+      "en": "Sikhan O Bikasher Manostatta ( Psychology Of Learning and Development)",
+      "bn": "Sikhan O Bikasher Manostatta ( Psychology Of Learning and Development)"
+    },
+    "author": {
+      "en": "Dr. Mitali Ponda, Debaprasad Biswas",
+      "bn": "Dr. Mitali Ponda, Debaprasad Biswas"
+    },
+    "category": {
+      "en": "M.Ed",
+      "bn": "এম.এড"
+    },
+    "mrp": 250,
+    "price": 238,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-317.jpg",
+    "motif": "✧",
+    "sourceId": 317
+  },
+  {
+    "id": "aaheli-315",
+    "title": {
+      "en": "M.Ed. Scanner (III)",
+      "bn": "M.Ed. Scanner (III)"
+    },
+    "author": {
+      "en": "Indira Nath , Sharmila Dutta",
+      "bn": "Indira Nath , Sharmila Dutta"
+    },
+    "category": {
+      "en": "M.Ed",
+      "bn": "এম.এড"
+    },
+    "mrp": 510,
+    "price": 485,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-315.jpg",
+    "motif": "✳",
+    "sourceId": 315
+  },
+  {
+    "id": "aaheli-314",
+    "title": {
+      "en": "M.Ed. Scanner ( IV)",
+      "bn": "M.Ed. Scanner ( IV)"
+    },
+    "author": {
+      "en": "Sharmila Dutta , Indira Nath",
+      "bn": "Sharmila Dutta , Indira Nath"
+    },
+    "category": {
+      "en": "M.Ed",
+      "bn": "এম.এড"
+    },
+    "mrp": 430,
+    "price": 409,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-314.jpg",
+    "motif": "☼",
+    "sourceId": 314
+  },
+  {
+    "id": "aaheli-313",
+    "title": {
+      "en": "Interview o Demo Teaching Scanner",
+      "bn": "Interview o Demo Teaching Scanner"
+    },
+    "author": {
+      "en": "Edited By : Research and Analysis by : BCSS",
+      "bn": "Edited By : Research and Analysis by : BCSS"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 230,
+    "price": 207,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-313.jpg",
+    "motif": "◉",
+    "sourceId": 313
+  },
+  {
+    "id": "aaheli-312",
+    "title": {
+      "en": "Upper Primary Bangla Scanner",
+      "bn": "Upper Primary Bangla Scanner"
+    },
+    "author": {
+      "en": "A Group Of Professors",
+      "bn": "A Group Of Professors"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 310,
+    "price": 264,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-312.jpg",
+    "motif": "❋",
+    "sourceId": 312
+  },
+  {
+    "id": "aaheli-311",
+    "title": {
+      "en": "Upper Primary TET (Social Studies/Social Science) Scanner",
+      "bn": "Upper Primary TET (Social Studies/Social Science) Scanner"
+    },
+    "author": {
+      "en": "A Group Of Professors",
+      "bn": "A Group Of Professors"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 590,
+    "price": 502,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-311.jpg",
+    "motif": "✿",
+    "sourceId": 311
+  },
+  {
+    "id": "aaheli-310",
+    "title": {
+      "en": "Quiker Maths",
+      "bn": "Quiker Maths"
+    },
+    "author": {
+      "en": "Dr. Partha Karmakar , Subhankar Dutta",
+      "bn": "Dr. Partha Karmakar , Subhankar Dutta"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 550,
+    "price": 468,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-310.jpg",
+    "motif": "✧",
+    "sourceId": 310
+  },
+  {
+    "id": "aaheli-309",
+    "title": {
+      "en": "SSC Karmasikkha Scanner",
+      "bn": "SSC Karmasikkha Scanner"
+    },
+    "author": {
+      "en": "a Group Of Professors",
+      "bn": "a Group Of Professors"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 590,
+    "price": 502,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-309.jpg",
+    "motif": "✳",
+    "sourceId": 309
+  },
+  {
+    "id": "aaheli-308",
+    "title": {
+      "en": "SSC English Scan-R",
+      "bn": "SSC English Scan-R"
+    },
+    "author": {
+      "en": "Basanta Barman , Sudhakar Sardar",
+      "bn": "Basanta Barman , Sudhakar Sardar"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 490,
+    "price": 417,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": null,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-308.jpg",
+    "motif": "☼",
+    "sourceId": 308
+  },
+  {
+    "id": "aaheli-307",
+    "title": {
+      "en": "SLST - Sikkhabigyan Scanner",
+      "bn": "SLST - Sikkhabigyan Scanner"
+    },
+    "author": {
+      "en": "A Group Of Professors",
+      "bn": "A Group Of Professors"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 990,
+    "price": 842,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-307.jpg",
+    "motif": "◉",
+    "sourceId": 307
+  },
+  {
+    "id": "slst-bangla-scanner",
+    "title": {
+      "en": "SLST - Bangla Scanner",
+      "bn": "SLST - Bangla Scanner"
+    },
+    "author": {
+      "en": "Dr. Chandan Kr Kundu",
+      "bn": "Dr. Chandan Kr Kundu"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 680,
+    "price": 578,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-306.jpg",
+    "motif": "❋",
+    "sourceId": 306
+  },
+  {
+    "id": "aaheli-305",
+    "title": {
+      "en": "SLST - Bhugol Scanner",
+      "bn": "SLST - Bhugol Scanner"
+    },
+    "author": {
+      "en": "Dr. Manash Mondal",
+      "bn": "Dr. Manash Mondal"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 790,
+    "price": 672,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-305.jpg",
+    "motif": "✿",
+    "sourceId": 305
+  },
+  {
+    "id": "aaheli-304",
+    "title": {
+      "en": "Sikkhamulak Darshon (Educational Philosophy) Major",
+      "bn": "Sikkhamulak Darshon (Educational Philosophy) Major"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda",
+      "bn": "Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 260,
+    "price": 247,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-304.jpg",
+    "motif": "✧",
+    "sourceId": 304
+  },
+  {
+    "id": "aaheli-303",
+    "title": {
+      "en": "Sikkhar Darshonik Buniyad (Philisophical Foundation Of Education) Minor",
+      "bn": "Sikkhar Darshonik Buniyad (Philisophical Foundation Of Education) Minor"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda",
+      "bn": "Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 200,
+    "price": 190,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-303.jpg",
+    "motif": "✳",
+    "sourceId": 303
+  },
+  {
+    "id": "aaheli-302",
+    "title": {
+      "en": "Mahan Sikkhabidgan (Great Educators) Multidisciolinary",
+      "bn": "Mahan Sikkhabidgan (Great Educators) Multidisciolinary"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda",
+      "bn": "Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 80,
+    "price": 76,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-302.jpg",
+    "motif": "☼",
+    "sourceId": 302
+  },
+  {
+    "id": "aaheli-301",
+    "title": {
+      "en": "Sikkhasroi Darson (Educational Philosophy) Major",
+      "bn": "Sikkhasroi Darson (Educational Philosophy) Major"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda",
+      "bn": "Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 200,
+    "price": 190,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-301.jpg",
+    "motif": "◉",
+    "sourceId": 301
+  },
+  {
+    "id": "aaheli-300",
+    "title": {
+      "en": "Sikkhar Nitisamuha (Principles Of Education) Minor",
+      "bn": "Sikkhar Nitisamuha (Principles Of Education) Minor"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda",
+      "bn": "Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 120,
+    "price": 114,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-300.jpg",
+    "motif": "❋",
+    "sourceId": 300
+  },
+  {
+    "id": "aaheli-299",
+    "title": {
+      "en": "Kishorder Nirbachito Rachana - Sankalan",
+      "bn": "Kishorder Nirbachito Rachana - Sankalan"
+    },
+    "author": {
+      "en": "ASIM KR MAHANTI",
+      "bn": "ASIM KR MAHANTI"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 170,
+    "price": 162,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-299.jpg",
+    "motif": "✿",
+    "sourceId": 299
+  },
+  {
+    "id": "aaheli-298",
+    "title": {
+      "en": "Chototder Nirbachito Rachona Sankalan",
+      "bn": "Chototder Nirbachito Rachona Sankalan"
+    },
+    "author": {
+      "en": "ASIM KR MAHANTI",
+      "bn": "ASIM KR MAHANTI"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 170,
+    "price": 162,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-298.jpg",
+    "motif": "✧",
+    "sourceId": 298
+  },
+  {
+    "id": "aaheli-297",
+    "title": {
+      "en": "Nirbachita Rachana Sankalan",
+      "bn": "Nirbachita Rachana Sankalan"
+    },
+    "author": {
+      "en": "ASIM KR MAHANTI",
+      "bn": "ASIM KR MAHANTI"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-297.jpg",
+    "motif": "✳",
+    "sourceId": 297
+  },
+  {
+    "id": "aaheli-296",
+    "title": {
+      "en": "Prachin Biswa : Samaj O Sanaskritir Bibartoner Aaloke (CC -2)",
+      "bn": "Prachin Biswa : Samaj O Sanaskritir Bibartoner Aaloke (CC -2)"
+    },
+    "author": {
+      "en": "Bhabesh Mondal",
+      "bn": "Bhabesh Mondal"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 150,
+    "price": 143,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-296.jpg",
+    "motif": "☼",
+    "sourceId": 296
+  },
+  {
+    "id": "aaheli-295",
+    "title": {
+      "en": "Aadi Parbe Bharoter Etihas (CC - 1/GE - 1)",
+      "bn": "Aadi Parbe Bharoter Etihas (CC - 1/GE - 1)"
+    },
+    "author": {
+      "en": "Goutam Kr Biswas , Himangshu Kr Mondal , Bhabesh Mondal, Lakkhan Ch Mondal",
+      "bn": "Goutam Kr Biswas , Himangshu Kr Mondal , Bhabesh Mondal, Lakkhan Ch Mondal"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 210,
+    "price": 200,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-295.jpg",
+    "motif": "◉",
+    "sourceId": 295
+  },
+  {
+    "id": "aaheli-294",
+    "title": {
+      "en": "Prachin Bharoter Etihas (CC-1)",
+      "bn": "Prachin Bharoter Etihas (CC-1)"
+    },
+    "author": {
+      "en": "Goutam Kr Biswas , Himangshu Kr Biswas , Lakkhan Ch Mondal",
+      "bn": "Goutam Kr Biswas , Himangshu Kr Biswas , Lakkhan Ch Mondal"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 120,
+    "price": 114,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-294.jpg",
+    "motif": "❋",
+    "sourceId": 294
+  },
+  {
+    "id": "aaheli-293",
+    "title": {
+      "en": "Aadi Parbe Bharoter Etihas (CC -3)",
+      "bn": "Aadi Parbe Bharoter Etihas (CC -3)"
+    },
+    "author": {
+      "en": "Dr. Samir Mondal , Sandipan Ganguly",
+      "bn": "Dr. Samir Mondal , Sandipan Ganguly"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-293.jpg",
+    "motif": "✿",
+    "sourceId": 293
+  },
+  {
+    "id": "aaheli-292",
+    "title": {
+      "en": "Madhyajuge Biswa : Samaj O Sanaskritir Bibartaner Aloke (CC-4)",
+      "bn": "Madhyajuge Biswa : Samaj O Sanaskritir Bibartaner Aloke (CC-4)"
+    },
+    "author": {
+      "en": "Bhabesh Mondal",
+      "bn": "Bhabesh Mondal"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 170,
+    "price": 162,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-292.jpg",
+    "motif": "✧",
+    "sourceId": 292
+  },
+  {
+    "id": "aaheli-291",
+    "title": {
+      "en": "Barnonamulak Bhasabigyan O Bangla Bhasa (CC-2)",
+      "bn": "Barnonamulak Bhasabigyan O Bangla Bhasa (CC-2)"
+    },
+    "author": {
+      "en": "Dr. Swraj Kr Das",
+      "bn": "Dr. Swraj Kr Das"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-291.jpg",
+    "motif": "✳",
+    "sourceId": 291
+  },
+  {
+    "id": "aaheli-290",
+    "title": {
+      "en": "Bangla Sahitter Etihas (CC-1)",
+      "bn": "Bangla Sahitter Etihas (CC-1)"
+    },
+    "author": {
+      "en": "Piush Sarkar",
+      "bn": "Piush Sarkar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 140,
+    "price": 133,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-290.jpg",
+    "motif": "☼",
+    "sourceId": 290
+  },
+  {
+    "id": "aaheli-289",
+    "title": {
+      "en": "Etihas Scanner ( Class - XII)",
+      "bn": "Etihas Scanner ( Class - XII)"
+    },
+    "author": {
+      "en": "Sandipan Ganguly",
+      "bn": "Sandipan Ganguly"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 400,
+    "price": 360,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-289.jpg",
+    "motif": "◉",
+    "sourceId": 289
+  },
+  {
+    "id": "aaheli-284",
+    "title": {
+      "en": "English Success Master (Class - XII)",
+      "bn": "English Success Master (Class - XII)"
+    },
+    "author": {
+      "en": "Subrata Ray",
+      "bn": "Subrata Ray"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 360,
+    "price": 324,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-284.jpg",
+    "motif": "❋",
+    "sourceId": 284
+  },
+  {
+    "id": "aaheli-283",
+    "title": {
+      "en": "Bangla Scanner (Class - XII)",
+      "bn": "Bangla Scanner (Class - XII)"
+    },
+    "author": {
+      "en": "Rituraj Goswami",
+      "bn": "Rituraj Goswami"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 300,
+    "price": 270,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-283.jpg",
+    "motif": "✿",
+    "sourceId": 283
+  },
+  {
+    "id": "aaheli-282",
+    "title": {
+      "en": "Sikkha Bigyan (Class- XII)",
+      "bn": "Sikkha Bigyan (Class- XII)"
+    },
+    "author": {
+      "en": "Nandita Battacharya , Biplab Sarkar",
+      "bn": "Nandita Battacharya , Biplab Sarkar"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 300,
+    "price": 270,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-282.jpg",
+    "motif": "✧",
+    "sourceId": 282
+  },
+  {
+    "id": "aaheli-281",
+    "title": {
+      "en": "Darshon Scanner (Class - XII)",
+      "bn": "Darshon Scanner (Class - XII)"
+    },
+    "author": {
+      "en": "Amit Karmakar",
+      "bn": "Amit Karmakar"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 280,
+    "price": 252,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-281.jpg",
+    "motif": "✳",
+    "sourceId": 281
+  },
+  {
+    "id": "aaheli-280",
+    "title": {
+      "en": "Darshon Scanner (Class- XI)",
+      "bn": "Darshon Scanner (Class- XI)"
+    },
+    "author": {
+      "en": "Amit Karmakar",
+      "bn": "Amit Karmakar"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 290,
+    "price": 261,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-280.jpg",
+    "motif": "☼",
+    "sourceId": 280
+  },
+  {
+    "id": "aaheli-279",
+    "title": {
+      "en": "Etihas Scanner (Class - XI)",
+      "bn": "Etihas Scanner (Class - XI)"
+    },
+    "author": {
+      "en": "Sandipan Ganguly",
+      "bn": "Sandipan Ganguly"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 250,
+    "price": 225,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-279.jpg",
+    "motif": "◉",
+    "sourceId": 279
+  },
+  {
+    "id": "aaheli-278",
+    "title": {
+      "en": "Sikkhabigyan Scanner (Class- XI)",
+      "bn": "Sikkhabigyan Scanner (Class- XI)"
+    },
+    "author": {
+      "en": "Nandita Battacharya , Biplab Sarkar , Dr. Binayak Chanda",
+      "bn": "Nandita Battacharya , Biplab Sarkar , Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 300,
+    "price": 270,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-278.jpg",
+    "motif": "❋",
+    "sourceId": 278
+  },
+  {
+    "id": "aaheli-277",
+    "title": {
+      "en": "Sikkhay Rashibigyan (Statistics in Education)",
+      "bn": "Sikkhay Rashibigyan (Statistics in Education)"
+    },
+    "author": {
+      "en": "Dr. Aisharya Dey",
+      "bn": "Dr. Aisharya Dey"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 300,
+    "price": 285,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-277.jpg",
+    "motif": "✿",
+    "sourceId": 277
+  },
+  {
+    "id": "aaheli-276",
+    "title": {
+      "en": "Sikkhay Gabesana Paddhoti (Research Methodology In English)",
+      "bn": "Sikkhay Gabesana Paddhoti (Research Methodology In English)"
+    },
+    "author": {
+      "en": "Debkumar Halder , Dr. Marisha Chakraborty, Dr. Prabir Ghosh",
+      "bn": "Debkumar Halder , Dr. Marisha Chakraborty, Dr. Prabir Ghosh"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 310,
+    "price": 295,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-276.jpg",
+    "motif": "✧",
+    "sourceId": 276
+  },
+  {
+    "id": "aaheli-275",
+    "title": {
+      "en": "Sikkhar Prathamik Vitti Scanner (Introduction To Education)",
+      "bn": "Sikkhar Prathamik Vitti Scanner (Introduction To Education)"
+    },
+    "author": {
+      "en": "Debkumar Halder , Dr. Marisha Chakraborty, Dr. Prabir Ghosh",
+      "bn": "Debkumar Halder , Dr. Marisha Chakraborty, Dr. Prabir Ghosh"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 100,
+    "price": 95,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-275.jpg",
+    "motif": "✳",
+    "sourceId": 275
+  },
+  {
+    "id": "aaheli-274",
+    "title": {
+      "en": "Samajtatter Porichay (Introduction To Sociology)",
+      "bn": "Samajtatter Porichay (Introduction To Sociology)"
+    },
+    "author": {
+      "en": "Dr. Ranjit Barman",
+      "bn": "Dr. Ranjit Barman"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-274.jpg",
+    "motif": "☼",
+    "sourceId": 274
+  },
+  {
+    "id": "aaheli-273",
+    "title": {
+      "en": "Sikkhak Sikkha (Teacher Education)",
+      "bn": "Sikkhak Sikkha (Teacher Education)"
+    },
+    "author": {
+      "en": "Dr. Udaysankar Kaburaj",
+      "bn": "Dr. Udaysankar Kaburaj"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 350,
+    "price": 333,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-273.jpg",
+    "motif": "◉",
+    "sourceId": 273
+  },
+  {
+    "id": "aaheli-272",
+    "title": {
+      "en": "Bharatia Samajtatta (Indian Sociology)",
+      "bn": "Bharatia Samajtatta (Indian Sociology)"
+    },
+    "author": {
+      "en": "Dr. Ranjit Barman",
+      "bn": "Dr. Ranjit Barman"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 220,
+    "price": 209,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-272.jpg",
+    "motif": "❋",
+    "sourceId": 272
+  },
+  {
+    "id": "aaheli-271",
+    "title": {
+      "en": "Sikkhar Samajtattik Vitti (Socioligical Foundation Of Education)",
+      "bn": "Sikkhar Samajtattik Vitti (Socioligical Foundation Of Education)"
+    },
+    "author": {
+      "en": "Dr. Ajit Modal , Subrata Bachar, Dr. Mom Mitra Dey",
+      "bn": "Dr. Ajit Modal , Subrata Bachar, Dr. Mom Mitra Dey"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 300,
+    "price": 285,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-271.jpg",
+    "motif": "✿",
+    "sourceId": 271
+  },
+  {
+    "id": "aaheli-270",
+    "title": {
+      "en": "Bharat Barshe Nri Sikkha (Women Education In India)",
+      "bn": "Bharat Barshe Nri Sikkha (Women Education In India)"
+    },
+    "author": {
+      "en": "Dr. Ajit Modal , Anup Bag",
+      "bn": "Dr. Ajit Modal , Anup Bag"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 350,
+    "price": 333,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-270.jpg",
+    "motif": "✧",
+    "sourceId": 270
+  },
+  {
+    "id": "aaheli-269",
+    "title": {
+      "en": "Porimap O Mullayan (Measurement & Evaluation)",
+      "bn": "Porimap O Mullayan (Measurement & Evaluation)"
+    },
+    "author": {
+      "en": "Dr. Rita Som, Dr. Rakhi BHhattacharaya",
+      "bn": "Dr. Rita Som, Dr. Rakhi BHhattacharaya"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 340,
+    "price": 323,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-269.jpg",
+    "motif": "✳",
+    "sourceId": 269
+  },
+  {
+    "id": "aaheli-268",
+    "title": {
+      "en": "Sikkhar Darshonik Poriprekkhit (Philosophical Prespective Of Education) 2nd",
+      "bn": "Sikkhar Darshonik Poriprekkhit (Philosophical Prespective Of Education) 2nd"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda , Dr. Tarini Halder",
+      "bn": "Dr. Binayak Chanda , Dr. Tarini Halder"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 350,
+    "price": 333,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-268.jpg",
+    "motif": "☼",
+    "sourceId": 268
+  },
+  {
+    "id": "aaheli-267",
+    "title": {
+      "en": "Sikkhar Darshonik Poriprekkhit (Philosophical Perspective Of Educational) 1st",
+      "bn": "Sikkhar Darshonik Poriprekkhit (Philosophical Perspective Of Educational) 1st"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda , Dr. Tarini Halder",
+      "bn": "Dr. Binayak Chanda , Dr. Tarini Halder"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 320,
+    "price": 304,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-267.jpg",
+    "motif": "◉",
+    "sourceId": 267
+  },
+  {
+    "id": "aaheli-266",
+    "title": {
+      "en": "Sikkha Monobidya (Educational Studies)",
+      "bn": "Sikkha Monobidya (Educational Studies)"
+    },
+    "author": {
+      "en": "Dr. Bijan Sarkar",
+      "bn": "Dr. Bijan Sarkar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 350,
+    "price": 333,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-266.jpg",
+    "motif": "❋",
+    "sourceId": 266
+  },
+  {
+    "id": "aaheli-265",
+    "title": {
+      "en": "DElEd Sishu Sikkha ( Child Studies)",
+      "bn": "DElEd Sishu Sikkha ( Child Studies)"
+    },
+    "author": {
+      "en": "Dr. Udaysankar Kaburaj, Dr. Urmi Chakraborty",
+      "bn": "Dr. Udaysankar Kaburaj, Dr. Urmi Chakraborty"
+    },
+    "category": {
+      "en": "D.El.Ed",
+      "bn": "ডি.এল.এড"
+    },
+    "mrp": 290,
+    "price": 276,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-265.jpg",
+    "motif": "✿",
+    "sourceId": 265
+  },
+  {
+    "id": "aaheli-264",
+    "title": {
+      "en": "DeElEd English ( Teaching of English )",
+      "bn": "DeElEd English ( Teaching of English )"
+    },
+    "author": {
+      "en": "Sudhakar Sardar , Madhumita Mukherjee , Rumpa Mandal",
+      "bn": "Sudhakar Sardar , Madhumita Mukherjee , Rumpa Mandal"
+    },
+    "category": {
+      "en": "D.El.Ed",
+      "bn": "ডি.এল.এড"
+    },
+    "mrp": 310,
+    "price": 295,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-264.jpg",
+    "motif": "✧",
+    "sourceId": 264
+  },
+  {
+    "id": "aaheli-263",
+    "title": {
+      "en": "Prathamik Sikkhay Gonit Sikkhan",
+      "bn": "Prathamik Sikkhay Gonit Sikkhan"
+    },
+    "author": {
+      "en": "Sankar kr Pal, Dr. Kamal Krishana Dey",
+      "bn": "Sankar kr Pal, Dr. Kamal Krishana Dey"
+    },
+    "category": {
+      "en": "D.El.Ed",
+      "bn": "ডি.এল.এড"
+    },
+    "mrp": 280,
+    "price": 266,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-263.jpg",
+    "motif": "✳",
+    "sourceId": 263
+  },
+  {
+    "id": "aaheli-262",
+    "title": {
+      "en": "DElEd Scanner (1st Year) 2026",
+      "bn": "DElEd Scanner (1st Year) 2026"
+    },
+    "author": {
+      "en": "Group Of Professors",
+      "bn": "Group Of Professors"
+    },
+    "category": {
+      "en": "D.El.Ed",
+      "bn": "ডি.এল.এড"
+    },
+    "mrp": 670,
+    "price": 637,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-262.jpeg",
+    "motif": "☼",
+    "sourceId": 262
+  },
+  {
+    "id": "aaheli-261",
+    "title": {
+      "en": "DElEd- Sikkha Addhayan (2nd Year)",
+      "bn": "DElEd- Sikkha Addhayan (2nd Year)"
+    },
+    "author": {
+      "en": "Dr. Dulal Mukhapadhay , Dr. Uday Sankar Kabiraj",
+      "bn": "Dr. Dulal Mukhapadhay , Dr. Uday Sankar Kabiraj"
+    },
+    "category": {
+      "en": "D.El.Ed",
+      "bn": "ডি.এল.এড"
+    },
+    "mrp": 260,
+    "price": 247,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-261.jpg",
+    "motif": "◉",
+    "sourceId": 261
+  },
+  {
+    "id": "aaheli-260",
+    "title": {
+      "en": "DElEd - Sikkhanbigyan (2nd Year)",
+      "bn": "DElEd - Sikkhanbigyan (2nd Year)"
+    },
+    "author": {
+      "en": "Dr. Mitali Panada , Debaprosad Biswas, Dr. Uday Sankar Kabiraj",
+      "bn": "Dr. Mitali Panada , Debaprosad Biswas, Dr. Uday Sankar Kabiraj"
+    },
+    "category": {
+      "en": "D.El.Ed",
+      "bn": "ডি.এল.এড"
+    },
+    "mrp": 310,
+    "price": 295,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-260.jpg",
+    "motif": "❋",
+    "sourceId": 260
+  },
+  {
+    "id": "aaheli-258",
+    "title": {
+      "en": "DElEd - Prathamik Sikkhak Sikkhane Bangla Bhasha Sikkhan Paddhoti",
+      "bn": "DElEd - Prathamik Sikkhak Sikkhane Bangla Bhasha Sikkhan Paddhoti"
+    },
+    "author": {
+      "en": "Dr. Naba Kumar Saha , Arun Kumar Baroi",
+      "bn": "Dr. Naba Kumar Saha , Arun Kumar Baroi"
+    },
+    "category": {
+      "en": "D.El.Ed",
+      "bn": "ডি.এল.এড"
+    },
+    "mrp": 280,
+    "price": 266,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-258.jpg",
+    "motif": "✿",
+    "sourceId": 258
+  },
+  {
+    "id": "aaheli-257",
+    "title": {
+      "en": "DElEd Paribesh Bigyan Sikkhan",
+      "bn": "DElEd Paribesh Bigyan Sikkhan"
+    },
+    "author": {
+      "en": "DR. KamalKrishna Dey, Amalendu Panja, Dr. Smritikanatha Bagh,",
+      "bn": "DR. KamalKrishna Dey, Amalendu Panja, Dr. Smritikanatha Bagh,"
+    },
+    "category": {
+      "en": "D.El.Ed",
+      "bn": "ডি.এল.এড"
+    },
+    "mrp": 290,
+    "price": 276,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-257.jpg",
+    "motif": "✧",
+    "sourceId": 257
+  },
+  {
+    "id": "aaheli-256",
+    "title": {
+      "en": "DElEd Samakalin Sikkha",
+      "bn": "DElEd Samakalin Sikkha"
+    },
+    "author": {
+      "en": "DR. KamalKrishna Dey, Dr. Smritikanatha Bagh, Dr. Uday Sankar Kabiraj",
+      "bn": "DR. KamalKrishna Dey, Dr. Smritikanatha Bagh, Dr. Uday Sankar Kabiraj"
+    },
+    "category": {
+      "en": "D.El.Ed",
+      "bn": "ডি.এল.এড"
+    },
+    "mrp": 320,
+    "price": 304,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-256.jpg",
+    "motif": "✳",
+    "sourceId": 256
+  },
+  {
+    "id": "aaheli-255",
+    "title": {
+      "en": "Samakalin Bharatbarsho o Sikkha Semester I",
+      "bn": "Samakalin Bharatbarsho o Sikkha Semester I"
+    },
+    "author": {
+      "en": "Dr. Dulal Mukhopadhayaya ,Dr. Tarini Halder,Dr. Binayak Chanda",
+      "bn": "Dr. Dulal Mukhopadhayaya ,Dr. Tarini Halder,Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 390,
+    "price": 371,
+    "sections": [
+      "sale"
+    ],
+    "semester": 1,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-255.jpg",
+    "motif": "☼",
+    "sourceId": 255
+  },
+  {
+    "id": "aaheli-254",
+    "title": {
+      "en": "Bangla Scanner (Major)",
+      "bn": "Bangla Scanner (Major)"
+    },
+    "author": {
+      "en": "Dr. Soumitra Mukhapadhaya , Suprio Nandi",
+      "bn": "Dr. Soumitra Mukhapadhaya , Suprio Nandi"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 390,
+    "price": 371,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-254.jpg",
+    "motif": "◉",
+    "sourceId": 254
+  },
+  {
+    "id": "aaheli-253",
+    "title": {
+      "en": "Education Scanner (Major)",
+      "bn": "Education Scanner (Major)"
+    },
+    "author": {
+      "en": "Biplab Sarkar , Debkumar Halder",
+      "bn": "Biplab Sarkar , Debkumar Halder"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 370,
+    "price": 352,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-253.jpeg",
+    "motif": "❋",
+    "sourceId": 253
+  },
+  {
+    "id": "aaheli-252",
+    "title": {
+      "en": "Etihas Scanner (Major)",
+      "bn": "Etihas Scanner (Major)"
+    },
+    "author": {
+      "en": "Bapan Mondal",
+      "bn": "Bapan Mondal"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 175,
+    "price": 166,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-252.jpg",
+    "motif": "✿",
+    "sourceId": 252
+  },
+  {
+    "id": "aaheli-248",
+    "title": {
+      "en": "VAC Scanner",
+      "bn": "VAC Scanner"
+    },
+    "author": {
+      "en": "Group Of Professors",
+      "bn": "Group Of Professors"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 130,
+    "price": 124,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-248.jpg",
+    "motif": "✧",
+    "sourceId": 248
+  },
+  {
+    "id": "aaheli-247",
+    "title": {
+      "en": "Etihas Scanner (MNC-1A/1B",
+      "bn": "Etihas Scanner (MNC-1A/1B"
+    },
+    "author": {
+      "en": "Mokshed Ali , Nitish Pal",
+      "bn": "Mokshed Ali , Nitish Pal"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 250,
+    "price": 238,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-247.jpg",
+    "motif": "✳",
+    "sourceId": 247
+  },
+  {
+    "id": "aaheli-246",
+    "title": {
+      "en": "Bangla Scanner ( Minor)",
+      "bn": "Bangla Scanner ( Minor)"
+    },
+    "author": {
+      "en": "Group Of Professors",
+      "bn": "Group Of Professors"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 140,
+    "price": 133,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-246.jpg",
+    "motif": "☼",
+    "sourceId": 246
+  },
+  {
+    "id": "aaheli-245",
+    "title": {
+      "en": "Bangla Scanner (MIL - 2)",
+      "bn": "Bangla Scanner (MIL - 2)"
+    },
+    "author": {
+      "en": "Soumitra Mukhapadhaya",
+      "bn": "Soumitra Mukhapadhaya"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 190,
+    "price": 181,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-245.jpg",
+    "motif": "◉",
+    "sourceId": 245
+  },
+  {
+    "id": "aaheli-244",
+    "title": {
+      "en": "Rastrabigya Scanner",
+      "bn": "Rastrabigya Scanner"
+    },
+    "author": {
+      "en": "Goutam Bisaws , Manali De Sarkar",
+      "bn": "Goutam Bisaws , Manali De Sarkar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 200,
+    "price": 190,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-244.jpeg",
+    "motif": "❋",
+    "sourceId": 244
+  },
+  {
+    "id": "aaheli-243",
+    "title": {
+      "en": "Samajbiddya Scanner (MnC-1/MnC-2)",
+      "bn": "Samajbiddya Scanner (MnC-1/MnC-2)"
+    },
+    "author": {
+      "en": "Sriparna Chakraborty, Brojeswar Roy Choudhury",
+      "bn": "Sriparna Chakraborty, Brojeswar Roy Choudhury"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 160,
+    "price": 152,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-243.jpg",
+    "motif": "✿",
+    "sourceId": 243
+  },
+  {
+    "id": "aaheli-242",
+    "title": {
+      "en": "Education Scanner ( Sikkhar Darsonik Vitti o Samaj Tattik Vitti ) Minor",
+      "bn": "Education Scanner ( Sikkhar Darsonik Vitti o Samaj Tattik Vitti ) Minor"
+    },
+    "author": {
+      "en": "Biplab Sarkar",
+      "bn": "Biplab Sarkar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 220,
+    "price": 209,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-242.jpg",
+    "motif": "✧",
+    "sourceId": 242
+  },
+  {
+    "id": "aaheli-241",
+    "title": {
+      "en": "Bengali Scanner (MIL - 1)",
+      "bn": "Bengali Scanner (MIL - 1)"
+    },
+    "author": {
+      "en": "Dr. Saumitra Mukhapadhaya",
+      "bn": "Dr. Saumitra Mukhapadhaya"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 135,
+    "price": 128,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-241.jpg",
+    "motif": "✳",
+    "sourceId": 241
+  },
+  {
+    "id": "aaheli-239",
+    "title": {
+      "en": "Darson Scanner",
+      "bn": "Darson Scanner"
+    },
+    "author": {
+      "en": "Goutam Dutta",
+      "bn": "Goutam Dutta"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 90,
+    "price": 86,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-239.jpg",
+    "motif": "☼",
+    "sourceId": 239
+  },
+  {
+    "id": "aaheli-234",
+    "title": {
+      "en": "Education Scanner",
+      "bn": "Education Scanner"
+    },
+    "author": {
+      "en": "Biplab Sarkar",
+      "bn": "Biplab Sarkar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 320,
+    "price": 304,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-234.jpg",
+    "motif": "◉",
+    "sourceId": 234
+  },
+  {
+    "id": "aaheli-233",
+    "title": {
+      "en": "Paribeshbidya Scanner (Environmental Studies) VAC",
+      "bn": "Paribeshbidya Scanner (Environmental Studies) VAC"
+    },
+    "author": {
+      "en": "Dr. Manash Mondal , Tarik Aanoar",
+      "bn": "Dr. Manash Mondal , Tarik Aanoar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 200,
+    "price": 190,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-233.jpg",
+    "motif": "❋",
+    "sourceId": 233
+  },
+  {
+    "id": "aaheli-232",
+    "title": {
+      "en": "Bangla Scanner (MDC - 1)",
+      "bn": "Bangla Scanner (MDC - 1)"
+    },
+    "author": {
+      "en": "Group Of Professors",
+      "bn": "Group Of Professors"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 80,
+    "price": 76,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-232.jpg",
+    "motif": "✿",
+    "sourceId": 232
+  },
+  {
+    "id": "aaheli-231",
+    "title": {
+      "en": "Bangla Scanner( MC-2 , SEC-1)",
+      "bn": "Bangla Scanner( MC-2 , SEC-1)"
+    },
+    "author": {
+      "en": "Group Of Professors",
+      "bn": "Group Of Professors"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 220,
+    "price": 209,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-231.jpg",
+    "motif": "✧",
+    "sourceId": 231
+  },
+  {
+    "id": "aaheli-230",
+    "title": {
+      "en": "Bangla Scanner (Bangla Sahitter Etihas : Prachin O Madhojug) MC-1",
+      "bn": "Bangla Scanner (Bangla Sahitter Etihas : Prachin O Madhojug) MC-1"
+    },
+    "author": {
+      "en": "Group Of Professors",
+      "bn": "Group Of Professors"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 200,
+    "price": 190,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-230.jpg",
+    "motif": "✳",
+    "sourceId": 230
+  },
+  {
+    "id": "aaheli-229",
+    "title": {
+      "en": "Etihas Scanner (SEM- I)",
+      "bn": "Etihas Scanner (SEM- I)"
+    },
+    "author": {
+      "en": "Mokshed Ali",
+      "bn": "Mokshed Ali"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 300,
+    "price": 285,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-229.jpg",
+    "motif": "☼",
+    "sourceId": 229
+  },
+  {
+    "id": "aaheli-228",
+    "title": {
+      "en": "Rastrabigyan Scanner (Political Science)",
+      "bn": "Rastrabigyan Scanner (Political Science)"
+    },
+    "author": {
+      "en": "Group Of Professors",
+      "bn": "Group Of Professors"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 300,
+    "price": 285,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-228.jpg",
+    "motif": "◉",
+    "sourceId": 228
+  },
+  {
+    "id": "aaheli-227",
+    "title": {
+      "en": "Bodhogammatay Bharatbarsha Scanner ( Understanding India )",
+      "bn": "Bodhogammatay Bharatbarsha Scanner ( Understanding India )"
+    },
+    "author": {
+      "en": "Dr. Manash Mondal",
+      "bn": "Dr. Manash Mondal"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 210,
+    "price": 200,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-227.jpg",
+    "motif": "❋",
+    "sourceId": 227
+  },
+  {
+    "id": "aaheli-226",
+    "title": {
+      "en": "Samajbidya Scanner [Prarambhik Samajtatta (Introduction To Sociology)]",
+      "bn": "Samajbidya Scanner [Prarambhik Samajtatta (Introduction To Sociology)]"
+    },
+    "author": {
+      "en": "Biplab Sarkar",
+      "bn": "Biplab Sarkar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 120,
+    "price": 114,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-226.jpg",
+    "motif": "✿",
+    "sourceId": 226
+  },
+  {
+    "id": "aaheli-225",
+    "title": {
+      "en": "Education Scanner (Sikkhar Darshonik Vitti ) Philosophical Foundation Of Education",
+      "bn": "Education Scanner (Sikkhar Darshonik Vitti ) Philosophical Foundation Of Education"
+    },
+    "author": {
+      "en": "Dr. Rittika Laskar",
+      "bn": "Dr. Rittika Laskar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 200,
+    "price": 190,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-225.jpg",
+    "motif": "✧",
+    "sourceId": 225
+  },
+  {
+    "id": "aaheli-224",
+    "title": {
+      "en": "Rastrobigyan Scanner ( Bharoter Sangbidhaner Bhumika : MAJOR & Bharoter Ain Pronali : SEC)",
+      "bn": "Rastrobigyan Scanner ( Bharoter Sangbidhaner Bhumika : MAJOR & Bharoter Ain Pronali : SEC)"
+    },
+    "author": {
+      "en": "Manali Dey Sarkar",
+      "bn": "Manali Dey Sarkar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 200,
+    "price": 190,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-224.jpg",
+    "motif": "✳",
+    "sourceId": 224
+  },
+  {
+    "id": "aaheli-223",
+    "title": {
+      "en": "Rastrabigyan Scanner (Understanding Political Science)",
+      "bn": "Rastrabigyan Scanner (Understanding Political Science)"
+    },
+    "author": {
+      "en": "Manali Dey Sarkar",
+      "bn": "Manali Dey Sarkar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-223.jpg",
+    "motif": "☼",
+    "sourceId": 223
+  },
+  {
+    "id": "aaheli-222",
+    "title": {
+      "en": "Paribesh Sikkha Scanner ( Environmental Education)",
+      "bn": "Paribesh Sikkha Scanner ( Environmental Education)"
+    },
+    "author": {
+      "en": "Dr. Manash Mondal , Sumitra Pal Karmakar",
+      "bn": "Dr. Manash Mondal , Sumitra Pal Karmakar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 200,
+    "price": 190,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-222.jpg",
+    "motif": "◉",
+    "sourceId": 222
+  },
+  {
+    "id": "aaheli-221",
+    "title": {
+      "en": "Bangla Scanner [Bangla Sahitter Etihas (Adhunik Jug : Sankhipta Porichay]",
+      "bn": "Bangla Scanner [Bangla Sahitter Etihas (Adhunik Jug : Sankhipta Porichay]"
+    },
+    "author": {
+      "en": "Dr. Purushottam Singha , Dr. Nanda Banerjee",
+      "bn": "Dr. Purushottam Singha , Dr. Nanda Banerjee"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-221.jpg",
+    "motif": "❋",
+    "sourceId": 221
+  },
+  {
+    "id": "aaheli-220",
+    "title": {
+      "en": "Bangla Scanner ( Baboharik Bangla Bhasa Charcha)",
+      "bn": "Bangla Scanner ( Baboharik Bangla Bhasa Charcha)"
+    },
+    "author": {
+      "en": "Group Of Professors",
+      "bn": "Group Of Professors"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 120,
+    "price": 114,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-220.jpg",
+    "motif": "✿",
+    "sourceId": 220
+  },
+  {
+    "id": "aaheli-219",
+    "title": {
+      "en": "Bangla Scanner (Bangla Sahitter Etihas)",
+      "bn": "Bangla Scanner (Bangla Sahitter Etihas)"
+    },
+    "author": {
+      "en": "Dr. Purushottam Singha , Dr. Setu Chattapadhaya",
+      "bn": "Dr. Purushottam Singha , Dr. Setu Chattapadhaya"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 250,
+    "price": 238,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-219.jpg",
+    "motif": "✧",
+    "sourceId": 219
+  },
+  {
+    "id": "aaheli-218",
+    "title": {
+      "en": "English Scanner (Enhancing Reading And Writing Skills)",
+      "bn": "English Scanner (Enhancing Reading And Writing Skills)"
+    },
+    "author": {
+      "en": "Anindra Kumar Bisaws",
+      "bn": "Anindra Kumar Bisaws"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 210,
+    "price": 200,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-218.jpg",
+    "motif": "✳",
+    "sourceId": 218
+  },
+  {
+    "id": "aaheli-217",
+    "title": {
+      "en": "Etihas Scanner (Bharoter Etihas : Aadi Parbo Theke 300 Khrishtabdo)",
+      "bn": "Etihas Scanner (Bharoter Etihas : Aadi Parbo Theke 300 Khrishtabdo)"
+    },
+    "author": {
+      "en": "Tapos Biswas, Nitish Pal, Biswajit Kar",
+      "bn": "Tapos Biswas, Nitish Pal, Biswajit Kar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 200,
+    "price": 190,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-217.jpg",
+    "motif": "☼",
+    "sourceId": 217
+  },
+  {
+    "id": "aaheli-216",
+    "title": {
+      "en": "Etihas Scanner (Bharater Etihas : Protham Parbo)",
+      "bn": "Etihas Scanner (Bharater Etihas : Protham Parbo)"
+    },
+    "author": {
+      "en": "Tapos Biswas, Nitish Pal, Biswajit Kar",
+      "bn": "Tapos Biswas, Nitish Pal, Biswajit Kar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-216.jpg",
+    "motif": "◉",
+    "sourceId": 216
+  },
+  {
+    "id": "aaheli-215",
+    "title": {
+      "en": "Uttarbanger Etihas Scanner (History Of North Bengal)",
+      "bn": "Uttarbanger Etihas Scanner (History Of North Bengal)"
+    },
+    "author": {
+      "en": "Tsposh Biswas, Biswajit Kar",
+      "bn": "Tsposh Biswas, Biswajit Kar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 140,
+    "price": 133,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-215.jpg",
+    "motif": "❋",
+    "sourceId": 215
+  },
+  {
+    "id": "aaheli-214",
+    "title": {
+      "en": "Oponibeshik Bharate Sikkhar Etiash ( History Of Education Colonial India)",
+      "bn": "Oponibeshik Bharate Sikkhar Etiash ( History Of Education Colonial India)"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda, Biplab Sarkar",
+      "bn": "Dr. Binayak Chanda, Biplab Sarkar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 140,
+    "price": 133,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-214.jpg",
+    "motif": "✿",
+    "sourceId": 214
+  },
+  {
+    "id": "aaheli-213",
+    "title": {
+      "en": "Sikkhar Samajtattik Vitti ( Sociological Foundation Of Education)",
+      "bn": "Sikkhar Samajtattik Vitti ( Sociological Foundation Of Education)"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda , Biplab Sarkar",
+      "bn": "Dr. Binayak Chanda , Biplab Sarkar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 200,
+    "price": 190,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-213.jpg",
+    "motif": "✧",
+    "sourceId": 213
+  },
+  {
+    "id": "aaheli-212",
+    "title": {
+      "en": "Sikkha Darson Scanner ( Educational Philosophy)",
+      "bn": "Sikkha Darson Scanner ( Educational Philosophy)"
+    },
+    "author": {
+      "en": "Biplab Sarkar",
+      "bn": "Biplab Sarkar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 150,
+    "price": 143,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-212.jpg",
+    "motif": "✳",
+    "sourceId": 212
+  },
+  {
+    "id": "aaheli-211",
+    "title": {
+      "en": "Sikkhar Monostattik Vitti ( Psychological Foundation Of Education )",
+      "bn": "Sikkhar Monostattik Vitti ( Psychological Foundation Of Education )"
+    },
+    "author": {
+      "en": "Dr. Bijan Sarkar",
+      "bn": "Dr. Bijan Sarkar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-211.jpg",
+    "motif": "☼",
+    "sourceId": 211
+  },
+  {
+    "id": "aaheli-210",
+    "title": {
+      "en": "KU NEP - Poribesh Sikkha Scanner (Environmental Education)",
+      "bn": "KU NEP - Poribesh Sikkha Scanner (Environmental Education)"
+    },
+    "author": {
+      "en": "Dr. Manash Mondal",
+      "bn": "Dr. Manash Mondal"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 190,
+    "price": 181,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-210.jpg",
+    "motif": "◉",
+    "sourceId": 210
+  },
+  {
+    "id": "aaheli-209",
+    "title": {
+      "en": "Parisankhangata Bisleson O Parodorsitar Obhikhha (Statistical Analysis And Achivement Test)",
+      "bn": "Parisankhangata Bisleson O Parodorsitar Obhikhha (Statistical Analysis And Achivement Test)"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda",
+      "bn": "Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-209.jpg",
+    "motif": "❋",
+    "sourceId": 209
+  },
+  {
+    "id": "aaheli-208",
+    "title": {
+      "en": "Sikkhasroyi Samajtatta ( Educational Sociology)",
+      "bn": "Sikkhasroyi Samajtatta ( Educational Sociology)"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda , Biplab Sarkar",
+      "bn": "Dr. Binayak Chanda , Biplab Sarkar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 200,
+    "price": 190,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-208.jpg",
+    "motif": "✿",
+    "sourceId": 208
+  },
+  {
+    "id": "aaheli-207",
+    "title": {
+      "en": "Sikkhar Darshonik Vitti (Philosophical Foundation Of Education)",
+      "bn": "Sikkhar Darshonik Vitti (Philosophical Foundation Of Education)"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda",
+      "bn": "Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 260,
+    "price": 247,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-207.jpg",
+    "motif": "✧",
+    "sourceId": 207
+  },
+  {
+    "id": "aaheli-205",
+    "title": {
+      "en": "Ganatantrik Nagarikattwer Drishtibhangi (Aspect of Democratic Citizenship)",
+      "bn": "Ganatantrik Nagarikattwer Drishtibhangi (Aspect of Democratic Citizenship)"
+    },
+    "author": {
+      "en": "Debkumar Halder, Dr. Marisha Chakraborty, Dr. Prabir Ghosh",
+      "bn": "Debkumar Halder, Dr. Marisha Chakraborty, Dr. Prabir Ghosh"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 130,
+    "price": 124,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-205.jpeg",
+    "motif": "✳",
+    "sourceId": 205
+  },
+  {
+    "id": "aaheli-204",
+    "title": {
+      "en": "Sikkhar samajtattwik Vitti (Sociological Foundation of Education) cu",
+      "bn": "Sikkhar samajtattwik Vitti (Sociological Foundation of Education) cu"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda",
+      "bn": "Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-204.jpeg",
+    "motif": "☼",
+    "sourceId": 204
+  },
+  {
+    "id": "aaheli-203",
+    "title": {
+      "en": "Sikkhar Manobaiganik Vitti (Psychological Foundation of Education)",
+      "bn": "Sikkhar Manobaiganik Vitti (Psychological Foundation of Education)"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda",
+      "bn": "Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-203.jpeg",
+    "motif": "◉",
+    "sourceId": 203
+  },
+  {
+    "id": "aaheli-202",
+    "title": {
+      "en": "Sikkhar samajttwatik Vitti(Sociological Foundation of Education)",
+      "bn": "Sikkhar samajttwatik Vitti(Sociological Foundation of Education)"
+    },
+    "author": {
+      "en": "Debkumar Halder, Dr. Marisha Chakraborty, Dr. Prabir Ghosh",
+      "bn": "Debkumar Halder, Dr. Marisha Chakraborty, Dr. Prabir Ghosh"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 130,
+    "price": 124,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-202.jpeg",
+    "motif": "❋",
+    "sourceId": 202
+  },
+  {
+    "id": "aaheli-201",
+    "title": {
+      "en": "Computer Application",
+      "bn": "Computer Application"
+    },
+    "author": {
+      "en": "Debkumar Halder, Dr. Marisha Chakraborty, Dr. Prabir Ghosh",
+      "bn": "Debkumar Halder, Dr. Marisha Chakraborty, Dr. Prabir Ghosh"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-201.jpeg",
+    "motif": "✿",
+    "sourceId": 201
+  },
+  {
+    "id": "aaheli-200",
+    "title": {
+      "en": "Cvac Scanner (Constitution values and Fundamental duties)",
+      "bn": "Cvac Scanner (Constitution values and Fundamental duties)"
+    },
+    "author": {
+      "en": "Edited by Asim Kr Mahanti & Debabrata Sarkar",
+      "bn": "Edited by Asim Kr Mahanti & Debabrata Sarkar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 140,
+    "price": 133,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-200.jpeg",
+    "motif": "✧",
+    "sourceId": 200
+  },
+  {
+    "id": "aaheli-199",
+    "title": {
+      "en": "Paribeshbidya (Environmental Studies)",
+      "bn": "Paribeshbidya (Environmental Studies)"
+    },
+    "author": {
+      "en": "Dr.Manas Mondal",
+      "bn": "Dr.Manas Mondal"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 300,
+    "price": 285,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-199.jpeg",
+    "motif": "✳",
+    "sourceId": 199
+  },
+  {
+    "id": "aaheli-198",
+    "title": {
+      "en": "Sikkhar Etihas (History of Education)",
+      "bn": "Sikkhar Etihas (History of Education)"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda",
+      "bn": "Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-198.jpeg",
+    "motif": "☼",
+    "sourceId": 198
+  },
+  {
+    "id": "aaheli-197",
+    "title": {
+      "en": "Mahan Sikkhabidgon (Great Educators)",
+      "bn": "Mahan Sikkhabidgon (Great Educators)"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda",
+      "bn": "Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 100,
+    "price": 95,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-197.jpeg",
+    "motif": "◉",
+    "sourceId": 197
+  },
+  {
+    "id": "aaheli-196",
+    "title": {
+      "en": "Sikkhagata Sangathan O Parikalpana (Educational Organization and Planning)",
+      "bn": "Sikkhagata Sangathan O Parikalpana (Educational Organization and Planning)"
+    },
+    "author": {
+      "en": "Debkumar Halder, Dr. Marisha Chakraborty, Dr. Prabir Ghosh",
+      "bn": "Debkumar Halder, Dr. Marisha Chakraborty, Dr. Prabir Ghosh"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 130,
+    "price": 124,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-196.jpg",
+    "motif": "❋",
+    "sourceId": 196
+  },
+  {
+    "id": "aaheli-195",
+    "title": {
+      "en": "Antarbhuktimulak Sikkha (Inclusive Education)",
+      "bn": "Antarbhuktimulak Sikkha (Inclusive Education)"
+    },
+    "author": {
+      "en": "Dr. Aiswarya Dey",
+      "bn": "Dr. Aiswarya Dey"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 130,
+    "price": 124,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-195.jpeg",
+    "motif": "✿",
+    "sourceId": 195
+  },
+  {
+    "id": "aaheli-194",
+    "title": {
+      "en": "Jogajoger Dakkhata (Connunication Skill)",
+      "bn": "Jogajoger Dakkhata (Connunication Skill)"
+    },
+    "author": {
+      "en": "Debkumar Halder, Dr. Prabir Ghosh",
+      "bn": "Debkumar Halder, Dr. Prabir Ghosh"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 110,
+    "price": 105,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-194.jpeg",
+    "motif": "✧",
+    "sourceId": 194
+  },
+  {
+    "id": "aaheli-193",
+    "title": {
+      "en": "Nirdeshona O Paramarshadan (Guidance & Counselling)",
+      "bn": "Nirdeshona O Paramarshadan (Guidance & Counselling)"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda",
+      "bn": "Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 170,
+    "price": 162,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-193.jpg",
+    "motif": "✳",
+    "sourceId": 193
+  },
+  {
+    "id": "aaheli-192",
+    "title": {
+      "en": "Sikkhar Prarombhik Dharona O Darshonik Vitti (Introduction & Philosophical Foundation of Education)",
+      "bn": "Sikkhar Prarombhik Dharona O Darshonik Vitti (Introduction & Philosophical Foundation of Education)"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda",
+      "bn": "Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 240,
+    "price": 228,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-192.jpg",
+    "motif": "☼",
+    "sourceId": 192
+  },
+  {
+    "id": "aaheli-191",
+    "title": {
+      "en": "English Scan-R (Compulsory English)",
+      "bn": "English Scan-R (Compulsory English)"
+    },
+    "author": {
+      "en": "Atanu Sarkar",
+      "bn": "Atanu Sarkar"
+    },
+    "category": {
+      "en": "University Books",
+      "bn": "বিশ্ববিদ্যালয়ের বই"
+    },
+    "mrp": 100,
+    "price": 95,
+    "sections": [
+      "sale"
+    ],
+    "semester": null,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-191.jpg",
+    "motif": "◉",
+    "sourceId": 191
+  },
+  {
+    "id": "aaheli-189",
+    "title": {
+      "en": "Primary TET ParibeshBidya (Environmental Studies)",
+      "bn": "Primary TET ParibeshBidya (Environmental Studies)"
+    },
+    "author": {
+      "en": "Dr. Manash Mondal",
+      "bn": "Dr. Manash Mondal"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 420,
+    "price": 357,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-189.jpg",
+    "motif": "❋",
+    "sourceId": 189
+  },
+  {
+    "id": "aaheli-188",
+    "title": {
+      "en": "Primary TET Practice Set Scanner",
+      "bn": "Primary TET Practice Set Scanner"
+    },
+    "author": {
+      "en": "Edited by Group Of Experts",
+      "bn": "Edited by Group Of Experts"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 290,
+    "price": 247,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-188.jpg",
+    "motif": "✿",
+    "sourceId": 188
+  },
+  {
+    "id": "aaheli-187",
+    "title": {
+      "en": "Bisoybostur Dharona o Samparko(Understanding Discipline And Subject) Semester-I",
+      "bn": "Bisoybostur Dharona o Samparko(Understanding Discipline And Subject) Semester-I"
+    },
+    "author": {
+      "en": "Dr. Dulal Mukhopadhayaya & Dr. Uday Sankar Kabiraj",
+      "bn": "Dr. Dulal Mukhopadhayaya & Dr. Uday Sankar Kabiraj"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 280,
+    "price": 266,
+    "sections": [
+      "sale"
+    ],
+    "semester": 1,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-187.jpg",
+    "motif": "✧",
+    "sourceId": 187
+  },
+  {
+    "id": "aaheli-186",
+    "title": {
+      "en": "B.Ed Success Master Semester I",
+      "bn": "B.Ed Success Master Semester I"
+    },
+    "author": {
+      "en": "Asim Kr Mahanti & Debabrata Sarkar",
+      "bn": "Asim Kr Mahanti & Debabrata Sarkar"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 580,
+    "price": 551,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": 1,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-186.jpg",
+    "motif": "✳",
+    "sourceId": 186
+  },
+  {
+    "id": "aaheli-185",
+    "title": {
+      "en": "Reading And Reflecting On Texts - I",
+      "bn": "Reading And Reflecting On Texts - I"
+    },
+    "author": {
+      "en": "Sambhunath Maji, Dr. Birbal Saha",
+      "bn": "Sambhunath Maji, Dr. Birbal Saha"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 250,
+    "price": 238,
+    "sections": [
+      "sale"
+    ],
+    "semester": 1,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-185.jpg",
+    "motif": "☼",
+    "sourceId": 185
+  },
+  {
+    "id": "aaheli-184",
+    "title": {
+      "en": "Language Across The Curriculum Semester I",
+      "bn": "Language Across The Curriculum Semester I"
+    },
+    "author": {
+      "en": "Sambhunath Maji, Dr. Birbal Saha",
+      "bn": "Sambhunath Maji, Dr. Birbal Saha"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 250,
+    "price": 238,
+    "sections": [
+      "sale"
+    ],
+    "semester": 1,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-184.jpg",
+    "motif": "◉",
+    "sourceId": 184
+  },
+  {
+    "id": "aaheli-183",
+    "title": {
+      "en": "Contemporary India And Education Semester I",
+      "bn": "Contemporary India And Education Semester I"
+    },
+    "author": {
+      "en": "Dr. Birbal Saha,Avijit Pandit ,Dr. Goutam Saha, Dr. Rudra Prasad Sinha",
+      "bn": "Dr. Birbal Saha,Avijit Pandit ,Dr. Goutam Saha, Dr. Rudra Prasad Sinha"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 390,
+    "price": 371,
+    "sections": [
+      "sale"
+    ],
+    "semester": 1,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-183.jpg",
+    "motif": "❋",
+    "sourceId": 183
+  },
+  {
+    "id": "aaheli-182",
+    "title": {
+      "en": "Childhood and Growing Up Semester I",
+      "bn": "Childhood and Growing Up Semester I"
+    },
+    "author": {
+      "en": "Dr.Sujit Pal, Dr.Rakheebrita Biswas, Dr. pranab Krishna Chanda",
+      "bn": "Dr.Sujit Pal, Dr.Rakheebrita Biswas, Dr. pranab Krishna Chanda"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 390,
+    "price": 371,
+    "sections": [
+      "sale"
+    ],
+    "semester": 1,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-182.jpg",
+    "motif": "✿",
+    "sourceId": 182
+  },
+  {
+    "id": "aaheli-181",
+    "title": {
+      "en": "Pedagogy Of Social Science Teaching ( Geography ) Semester - II English Version",
+      "bn": "Pedagogy Of Social Science Teaching ( Geography ) Semester - II English Version"
+    },
+    "author": {
+      "en": "Dr. Abhishek Bhattacharyya",
+      "bn": "Dr. Abhishek Bhattacharyya"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 220,
+    "price": 209,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-181.jpg",
+    "motif": "✧",
+    "sourceId": 181
+  },
+  {
+    "id": "aaheli-180",
+    "title": {
+      "en": "Understanding Discipline And Subject - I",
+      "bn": "Understanding Discipline And Subject - I"
+    },
+    "author": {
+      "en": "Dr. Khagendranath Chattopadhyay, Dr Papiya Upadhyay",
+      "bn": "Dr. Khagendranath Chattopadhyay, Dr Papiya Upadhyay"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "sale"
+    ],
+    "semester": 1,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-180.jpg",
+    "motif": "✳",
+    "sourceId": 180
+  },
+  {
+    "id": "aaheli-179",
+    "title": {
+      "en": "Pedagogy Of Social Science Teaching ( History ) Semester - II English Version",
+      "bn": "Pedagogy Of Social Science Teaching ( History ) Semester - II English Version"
+    },
+    "author": {
+      "en": "Shuchita Mondal, Edited By Goutam Kr. Biswas",
+      "bn": "Shuchita Mondal, Edited By Goutam Kr. Biswas"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 310,
+    "price": 295,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-179.jpg",
+    "motif": "☼",
+    "sourceId": 179
+  },
+  {
+    "id": "aaheli-178",
+    "title": {
+      "en": "Pedagogy Science Teaching ( Life Science ) Semester - II English Version",
+      "bn": "Pedagogy Science Teaching ( Life Science ) Semester - II English Version"
+    },
+    "author": {
+      "en": "Dr. Rakheebrita Biswas",
+      "bn": "Dr. Rakheebrita Biswas"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 290,
+    "price": 276,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-178.jpg",
+    "motif": "◉",
+    "sourceId": 178
+  },
+  {
+    "id": "aaheli-177",
+    "title": {
+      "en": "B.Ed Scanner - I (Beng) 2026",
+      "bn": "B.Ed Scanner - I (Beng) 2026"
+    },
+    "author": {
+      "en": "A GROUP OF PROFESSORS",
+      "bn": "A GROUP OF PROFESSORS"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 540,
+    "price": 513,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": 1,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-177.jpg",
+    "motif": "❋",
+    "sourceId": 177
+  },
+  {
+    "id": "aaheli-176",
+    "title": {
+      "en": "Pedagogy Of Learning Teaching ( English ) Semester - II",
+      "bn": "Pedagogy Of Learning Teaching ( English ) Semester - II"
+    },
+    "author": {
+      "en": "Sudhakar Sardar",
+      "bn": "Sudhakar Sardar"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 300,
+    "price": 285,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-176.jpg",
+    "motif": "✿",
+    "sourceId": 176
+  },
+  {
+    "id": "aaheli-175",
+    "title": {
+      "en": "Pedagogy Of Science Teaching ( Physical Science ) Semester - II English Version",
+      "bn": "Pedagogy Of Science Teaching ( Physical Science ) Semester - II English Version"
+    },
+    "author": {
+      "en": "Dr. Md. Jamal Uddin, Prof. P. C. Agarwal",
+      "bn": "Dr. Md. Jamal Uddin, Prof. P. C. Agarwal"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 210,
+    "price": 200,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-175.jpg",
+    "motif": "✧",
+    "sourceId": 175
+  },
+  {
+    "id": "aaheli-174",
+    "title": {
+      "en": "B.Ed Practicum Ruprekha Semester -I",
+      "bn": "B.Ed Practicum Ruprekha Semester -I"
+    },
+    "author": {
+      "en": "Dr. Bijon Sarkar, Dr. Tarini Haldar, Dr. Birbal Saha, Abhijit Pandit",
+      "bn": "Dr. Bijon Sarkar, Dr. Tarini Haldar, Dr. Birbal Saha, Abhijit Pandit"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 340,
+    "price": 323,
+    "sections": [
+      "sale"
+    ],
+    "semester": 1,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-174.jpg",
+    "motif": "✳",
+    "sourceId": 174
+  },
+  {
+    "id": "aaheli-173",
+    "title": {
+      "en": "Pathyapustak: Pathon o Pratifalan (Reading and Reflecting on Texts) Semester I",
+      "bn": "Pathyapustak: Pathon o Pratifalan (Reading and Reflecting on Texts) Semester I"
+    },
+    "author": {
+      "en": "Mahua Bandhu (Chatterjee), Sandip Sharma",
+      "bn": "Mahua Bandhu (Chatterjee), Sandip Sharma"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 170,
+    "price": 162,
+    "sections": [
+      "sale"
+    ],
+    "semester": 1,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-173.jpg",
+    "motif": "☼",
+    "sourceId": 173
+  },
+  {
+    "id": "aaheli-172",
+    "title": {
+      "en": "Assessment For Learning Semester - II English Version",
+      "bn": "Assessment For Learning Semester - II English Version"
+    },
+    "author": {
+      "en": "Dr. Mitali Panada , Dr. Rakheebrita Biswas",
+      "bn": "Dr. Mitali Panada , Dr. Rakheebrita Biswas"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 350,
+    "price": 333,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-172.jpg",
+    "motif": "◉",
+    "sourceId": 172
+  },
+  {
+    "id": "primary-tet-scanner",
+    "title": {
+      "en": "Primary Tet Scanner (Complete Guide Book) Edition:2026",
+      "bn": "Primary Tet Scanner (Complete Guide Book) Edition:2026"
+    },
+    "author": {
+      "en": "Edited by : A Group of Professors",
+      "bn": "Edited by : A Group of Professors"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 690,
+    "price": 587,
+    "sections": [
+      "bestseller",
+      "sale",
+      "featured"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-171.jpg",
+    "motif": "❋",
+    "sourceId": 171
+  },
+  {
+    "id": "aaheli-170",
+    "title": {
+      "en": "Drama & Arts In Education Semester - II English Version",
+      "bn": "Drama & Arts In Education Semester - II English Version"
+    },
+    "author": {
+      "en": "Dr. Partha Chattapadhayay , Baruna Sengupta",
+      "bn": "Dr. Partha Chattapadhayay , Baruna Sengupta"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 150,
+    "price": 143,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-170.jpg",
+    "motif": "✿",
+    "sourceId": 170
+  },
+  {
+    "id": "aaheli-169",
+    "title": {
+      "en": "Pathon Pranali Pthyapustke Pratifalan (Reading and Reflecting on Text) - I",
+      "bn": "Pathon Pranali Pthyapustke Pratifalan (Reading and Reflecting on Text) - I"
+    },
+    "author": {
+      "en": "Dr. Birbal Saha & Sambhunath Maji",
+      "bn": "Dr. Birbal Saha & Sambhunath Maji"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 310,
+    "price": 295,
+    "sections": [
+      "sale"
+    ],
+    "semester": 1,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-169.jpg",
+    "motif": "✧",
+    "sourceId": 169
+  },
+  {
+    "id": "aaheli-168",
+    "title": {
+      "en": "Learning & Teaching Semester - II English Version",
+      "bn": "Learning & Teaching Semester - II English Version"
+    },
+    "author": {
+      "en": "Dr. Mitali Panda , Dr. Md Jamal Uddin . Edited By Dr. Kamal Krishna De",
+      "bn": "Dr. Mitali Panda , Dr. Md Jamal Uddin . Edited By Dr. Kamal Krishna De"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 350,
+    "price": 333,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-168.jpg",
+    "motif": "✳",
+    "sourceId": 168
+  },
+  {
+    "id": "aaheli-167",
+    "title": {
+      "en": "PATHAKROME BHASA SIKKHAR BISTRITI",
+      "bn": "PATHAKROME BHASA SIKKHAR BISTRITI"
+    },
+    "author": {
+      "en": "Dr. Arun Kumar Barui",
+      "bn": "Dr. Arun Kumar Barui"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 200,
+    "price": 190,
+    "sections": [
+      "sale"
+    ],
+    "semester": 1,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-167.jpg",
+    "motif": "☼",
+    "sourceId": 167
+  },
+  {
+    "id": "tet-child-development",
+    "title": {
+      "en": "Tet Scanner Sishubikash O Pedagogy (Child Development and Pedagogy)",
+      "bn": "Tet Scanner Sishubikash O Pedagogy (Child Development and Pedagogy)"
+    },
+    "author": {
+      "en": "Dr. Binayak Chanda",
+      "bn": "Dr. Binayak Chanda"
+    },
+    "category": {
+      "en": "Competitive Exams",
+      "bn": "প্রতিযোগিতামূলক পরীক্ষা"
+    },
+    "mrp": 490,
+    "price": 417,
+    "sections": [
+      "bestseller",
+      "sale",
+      "featured"
+    ],
+    "semester": null,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-166.jpeg",
+    "motif": "◉",
+    "sourceId": 166
+  },
+  {
+    "id": "aaheli-165",
+    "title": {
+      "en": "Knowledge And Curriculum Semester - II English Version",
+      "bn": "Knowledge And Curriculum Semester - II English Version"
+    },
+    "author": {
+      "en": "DR. Koushik Chakraborty , Dr. Rakheebrita Biswas",
+      "bn": "DR. Koushik Chakraborty , Dr. Rakheebrita Biswas"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 360,
+    "price": 342,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-165.jpg",
+    "motif": "❋",
+    "sourceId": 165
+  },
+  {
+    "id": "aaheli-164",
+    "title": {
+      "en": "Pedagogy Of Social Science Teaching ( Education ) Semester - II English Version",
+      "bn": "Pedagogy Of Social Science Teaching ( Education ) Semester - II English Version"
+    },
+    "author": {
+      "en": "Indira Nath , Sharmila Dutta",
+      "bn": "Indira Nath , Sharmila Dutta"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 160,
+    "price": 152,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-164.jpg",
+    "motif": "✿",
+    "sourceId": 164
+  },
+  {
+    "id": "aaheli-162",
+    "title": {
+      "en": "Pedagogy Of Social Teaching ( Political Science) Semester - II English Version",
+      "bn": "Pedagogy Of Social Teaching ( Political Science) Semester - II English Version"
+    },
+    "author": {
+      "en": "Dr. Mintu Halder",
+      "bn": "Dr. Mintu Halder"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 260,
+    "price": 247,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-162.jpg",
+    "motif": "✧",
+    "sourceId": 162
+  },
+  {
+    "id": "aaheli-160",
+    "title": {
+      "en": "Pedagogy Of Mathamatics Teaching Semester - II (English Version)",
+      "bn": "Pedagogy Of Mathamatics Teaching Semester - II (English Version)"
+    },
+    "author": {
+      "en": "Dr. Arup Kundu",
+      "bn": "Dr. Arup Kundu"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 290,
+    "price": 276,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "English",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-160.jpg",
+    "motif": "✳",
+    "sourceId": 160
+  },
+  {
+    "id": "aaheli-159",
+    "title": {
+      "en": "B.Ed. Bhugol Scanner (Method) Semester - II",
+      "bn": "B.Ed. Bhugol Scanner (Method) Semester - II"
+    },
+    "author": {
+      "en": "Suchita Mondal",
+      "bn": "Suchita Mondal"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 240,
+    "price": 228,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-159.jpg",
+    "motif": "☼",
+    "sourceId": 159
+  },
+  {
+    "id": "aaheli-158",
+    "title": {
+      "en": "Sishu o Bikash (Childhood and Growing up) - I",
+      "bn": "Sishu o Bikash (Childhood and Growing up) - I"
+    },
+    "author": {
+      "en": "Dr. Bijon Sarkar",
+      "bn": "Dr. Bijon Sarkar"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 270,
+    "price": 257,
+    "sections": [
+      "sale"
+    ],
+    "semester": 1,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-158.jpg",
+    "motif": "◉",
+    "sourceId": 158
+  },
+  {
+    "id": "aaheli-157",
+    "title": {
+      "en": "B.Ed. Bengali Scanner (Method) Semester - II",
+      "bn": "B.Ed. Bengali Scanner (Method) Semester - II"
+    },
+    "author": {
+      "en": "Arun Kr Barai & Sisir Mondal",
+      "bn": "Arun Kr Barai & Sisir Mondal"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 180,
+    "price": 171,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-157.jpg",
+    "motif": "❋",
+    "sourceId": 157
+  },
+  {
+    "id": "aaheli-155",
+    "title": {
+      "en": "B.Ed. Etihas Scanner (Semester - II) Bengali Version",
+      "bn": "B.Ed. Etihas Scanner (Semester - II) Bengali Version"
+    },
+    "author": {
+      "en": "Goutam Kr Biswas",
+      "bn": "Goutam Kr Biswas"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 240,
+    "price": 228,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-155.jpg",
+    "motif": "✿",
+    "sourceId": 155
+  },
+  {
+    "id": "aaheli-154",
+    "title": {
+      "en": "B.Ed. Education Scanner (Semester - II) Bengali Version",
+      "bn": "B.Ed. Education Scanner (Semester - II) Bengali Version"
+    },
+    "author": {
+      "en": "Dr. Rajib Mondal , Dr. Pronati Mistry",
+      "bn": "Dr. Rajib Mondal , Dr. Pronati Mistry"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 360,
+    "price": 342,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-154.jpg",
+    "motif": "✧",
+    "sourceId": 154
+  },
+  {
+    "id": "aaheli-153",
+    "title": {
+      "en": "B.Ed. BhoutoBigyan Scanner (Semester - II ) Bengali Version",
+      "bn": "B.Ed. BhoutoBigyan Scanner (Semester - II ) Bengali Version"
+    },
+    "author": {
+      "en": "Rajkumar Mondal",
+      "bn": "Rajkumar Mondal"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 220,
+    "price": 209,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-153.jpg",
+    "motif": "✳",
+    "sourceId": 153
+  },
+  {
+    "id": "aaheli-152",
+    "title": {
+      "en": "B.Ed Practicum Ruprekha (Semester - II) Bengali Version",
+      "bn": "B.Ed Practicum Ruprekha (Semester - II) Bengali Version"
+    },
+    "author": {
+      "en": "Dr. Chandan Adhikary",
+      "bn": "Dr. Chandan Adhikary"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 330,
+    "price": 314,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-152.jpg",
+    "motif": "☼",
+    "sourceId": 152
+  },
+  {
+    "id": "aaheli-151",
+    "title": {
+      "en": "Bhasa Shikkhoner Poddhoti O Prayog ( Sanaskrit) Semester - II Bengali Version",
+      "bn": "Bhasa Shikkhoner Poddhoti O Prayog ( Sanaskrit) Semester - II Bengali Version"
+    },
+    "author": {
+      "en": "Gita Das, Nibedita Choudhury",
+      "bn": "Gita Das, Nibedita Choudhury"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 240,
+    "price": 228,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-151.jpg",
+    "motif": "◉",
+    "sourceId": 151
+  },
+  {
+    "id": "aaheli-150",
+    "title": {
+      "en": "SamajBigyan Sikkhoner Poddhoti O Kousol (Etihas) Semester - II Bengali Verson",
+      "bn": "SamajBigyan Sikkhoner Poddhoti O Kousol (Etihas) Semester - II Bengali Verson"
+    },
+    "author": {
+      "en": "Dr. Tarini Halder , Goutam Kr Biswas",
+      "bn": "Dr. Tarini Halder , Goutam Kr Biswas"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 270,
+    "price": 257,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-150.jpg",
+    "motif": "❋",
+    "sourceId": 150
+  },
+  {
+    "id": "aaheli-149",
+    "title": {
+      "en": "SamajBigyan Sikkhoner Poddhoti O Kousol (RastroBigyan) Semester - II Bengali Version",
+      "bn": "SamajBigyan Sikkhoner Poddhoti O Kousol (RastroBigyan) Semester - II Bengali Version"
+    },
+    "author": {
+      "en": "Abhijit Ghosh",
+      "bn": "Abhijit Ghosh"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 270,
+    "price": 257,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-149.jpg",
+    "motif": "✿",
+    "sourceId": 149
+  },
+  {
+    "id": "aaheli-148",
+    "title": {
+      "en": "SamajBigyan Sikkhoner Podhoti O Kousal ( Darson ) Semester - II Bengali Version",
+      "bn": "SamajBigyan Sikkhoner Podhoti O Kousal ( Darson ) Semester - II Bengali Version"
+    },
+    "author": {
+      "en": "Kakali Mukhpadhya",
+      "bn": "Kakali Mukhpadhya"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 210,
+    "price": 200,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-148.jpg",
+    "motif": "✧",
+    "sourceId": 148
+  },
+  {
+    "id": "aaheli-147",
+    "title": {
+      "en": "Gonit Sikkhaner AAdhunik Kousal ( Gonit ) Semester - II Bengali Version",
+      "bn": "Gonit Sikkhaner AAdhunik Kousal ( Gonit ) Semester - II Bengali Version"
+    },
+    "author": {
+      "en": "Dr. Surapati Pramanik",
+      "bn": "Dr. Surapati Pramanik"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 270,
+    "price": 257,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-147.jpg",
+    "motif": "✳",
+    "sourceId": 147
+  },
+  {
+    "id": "aaheli-146",
+    "title": {
+      "en": "Bigyan Sikhoner Padhyoti O Proyog (Jibanbigyan ) Semester II Bengali Version",
+      "bn": "Bigyan Sikhoner Padhyoti O Proyog (Jibanbigyan ) Semester II Bengali Version"
+    },
+    "author": {
+      "en": "Dr. Debiprosad Nag Choudhury, Dr. Sujit Pal, Amlan Ganguly, Dr. Mita Howlader",
+      "bn": "Dr. Debiprosad Nag Choudhury, Dr. Sujit Pal, Amlan Ganguly, Dr. Mita Howlader"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 240,
+    "price": 228,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-146.jpg",
+    "motif": "☼",
+    "sourceId": 146
+  },
+  {
+    "id": "aaheli-145",
+    "title": {
+      "en": "Samaj bigyan sikkhoner paddhoti o koushol (bhugol ) semester - II Bengali Version",
+      "bn": "Samaj bigyan sikkhoner paddhoti o koushol (bhugol ) semester - II Bengali Version"
+    },
+    "author": {
+      "en": "Dr. Jayarati Dasgupta",
+      "bn": "Dr. Jayarati Dasgupta"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 250,
+    "price": 238,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-145.jpg",
+    "motif": "◉",
+    "sourceId": 145
+  },
+  {
+    "id": "aaheli-144",
+    "title": {
+      "en": "Samajbigyan Sihhon : tatta o proyog (sikhabigyan) Semester - II Bengali Version)",
+      "bn": "Samajbigyan Sihhon : tatta o proyog (sikhabigyan) Semester - II Bengali Version)"
+    },
+    "author": {
+      "en": "Adhapak Dr. Dulal Mukhapadhya, Dr. Uday Sankar Kabiraj",
+      "bn": "Adhapak Dr. Dulal Mukhapadhya, Dr. Uday Sankar Kabiraj"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 320,
+    "price": 304,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-144.jpg",
+    "motif": "❋",
+    "sourceId": 144
+  },
+  {
+    "id": "aaheli-143",
+    "title": {
+      "en": "Bigyan Sikkhoner Poddhoti O Proyog (BhoutoBigyan) Semester - II) Bengali Version",
+      "bn": "Bigyan Sikkhoner Poddhoti O Proyog (BhoutoBigyan) Semester - II) Bengali Version"
+    },
+    "author": {
+      "en": "Dr. subhash Ch Bhat , Dr. Protap KR Jana",
+      "bn": "Dr. subhash Ch Bhat , Dr. Protap KR Jana"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 270,
+    "price": 257,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-143.jpg",
+    "motif": "✿",
+    "sourceId": 143
+  },
+  {
+    "id": "aaheli-142",
+    "title": {
+      "en": "Bhasa Sikkhoner Poddhoti O Proyag (Bangla) Semester- II",
+      "bn": "Bhasa Sikkhoner Poddhoti O Proyag (Bangla) Semester- II"
+    },
+    "author": {
+      "en": "Dr. Sujata Raha, Baishali Basu",
+      "bn": "Dr. Sujata Raha, Baishali Basu"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 320,
+    "price": 304,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-142.jpg",
+    "motif": "✧",
+    "sourceId": 142
+  },
+  {
+    "id": "aaheli-141",
+    "title": {
+      "en": "Shikhay Natak O Charukala Semester- II ( Bengali Version)",
+      "bn": "Shikhay Natak O Charukala Semester- II ( Bengali Version)"
+    },
+    "author": {
+      "en": "Dr. Sujata Ray Manna, Dr. Sumana Dutta, Tamal Paul",
+      "bn": "Dr. Sujata Ray Manna, Dr. Sumana Dutta, Tamal Paul"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 250,
+    "price": 238,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#b94f39",
+    "coverImage": "/images/original-covers/source-141.jpg",
+    "motif": "✳",
+    "sourceId": 141
+  },
+  {
+    "id": "aaheli-140",
+    "title": {
+      "en": "Sikhaner Mullayon - II ( Bengali Version)",
+      "bn": "Sikhaner Mullayon - II ( Bengali Version)"
+    },
+    "author": {
+      "en": "Adhapak Dr. Kamalkrishna Dey, Dr. Khagendranath Chattapadhya, Dr. Subhas Ch Bhat",
+      "bn": "Adhapak Dr. Kamalkrishna Dey, Dr. Khagendranath Chattapadhya, Dr. Subhas Ch Bhat"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 320,
+    "price": 304,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#54705d",
+    "coverImage": "/images/original-covers/source-140.jpg",
+    "motif": "☼",
+    "sourceId": 140
+  },
+  {
+    "id": "aaheli-139",
+    "title": {
+      "en": "Sikhon o Shikkhon Semester - II ( Bengali Version )",
+      "bn": "Sikhon o Shikkhon Semester - II ( Bengali Version )"
+    },
+    "author": {
+      "en": "Dr. Bijan Sarkar",
+      "bn": "Dr. Bijan Sarkar"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 300,
+    "price": 285,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#d49a3b",
+    "coverImage": "/images/original-covers/source-139.jpg",
+    "motif": "◉",
+    "sourceId": 139
+  },
+  {
+    "id": "aaheli-138",
+    "title": {
+      "en": "Pragya Pathakrome Semester II (Bengali Version)",
+      "bn": "Pragya Pathakrome Semester II (Bengali Version)"
+    },
+    "author": {
+      "en": "DR. TARINI HALDER",
+      "bn": "DR. TARINI HALDER"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 270,
+    "price": 257,
+    "sections": [
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#7776a4",
+    "coverImage": "/images/original-covers/source-138.jpg",
+    "motif": "❋",
+    "sourceId": 138
+  },
+  {
+    "id": "aaheli-137",
+    "title": {
+      "en": "B.Ed Scanner Semester II 2026 (Bengali)",
+      "bn": "B.Ed Scanner Semester II 2026 (Bengali)"
+    },
+    "author": {
+      "en": "Edited by Asim Kr Mahanti & Debabrata Sarkar",
+      "bn": "Edited by Asim Kr Mahanti & Debabrata Sarkar"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 590,
+    "price": 561,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#bb7358",
+    "coverImage": "/images/original-covers/source-137.jpeg",
+    "motif": "✿",
+    "sourceId": 137
+  },
+  {
+    "id": "aaheli-136",
+    "title": {
+      "en": "B.Ed SUCCESS MASTER (2026) SEMESTER - II",
+      "bn": "B.Ed SUCCESS MASTER (2026) SEMESTER - II"
+    },
+    "author": {
+      "en": "SOURAVI THAKUR, SHUCHITA MONDAL, INDIRA NATH",
+      "bn": "SOURAVI THAKUR, SHUCHITA MONDAL, INDIRA NATH"
+    },
+    "category": {
+      "en": "B.Ed",
+      "bn": "বি.এড"
+    },
+    "mrp": 590,
+    "price": 561,
+    "sections": [
+      "bestseller",
+      "sale"
+    ],
+    "semester": 2,
+    "language": "Bengali",
+    "publisher": "Aaheli Publishers",
+    "accent": "#577e8c",
+    "coverImage": "/images/original-covers/source-136.jpg",
+    "motif": "✧",
+    "sourceId": 136
+  }
+]

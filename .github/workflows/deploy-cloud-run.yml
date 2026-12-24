@@ -1,0 +1,85 @@
+name: Cloud Run CI/CD
+
+on:
+  push:
+    branches: [sridev1]
+  pull_request:
+    branches: [sridev1]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: aheli publication
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: aheli publication/package-lock.json
+      - run: npm ci
+      - run: npm test
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: test
+    runs-on: [self-hosted, self-hosted-gcp]
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      GCP_PROJECT_ID: project-28aa768c-1384-4854-bfe
+      GCP_REGION: us-central1
+      CLOUD_RUN_SERVICE: hello-cloud-run
+      ARTIFACT_REGISTRY_REPOSITORY: cloud-run-source-deploy
+      GCP_WORKLOAD_IDENTITY_PROVIDER: projects/509404167458/locations/global/workloadIdentityPools/hello-cloud-run-github/providers/github
+      GCP_SERVICE_ACCOUNT: hello-cloud-run-deployer@project-28aa768c-1384-4854-bfe.iam.gserviceaccount.com
+      CLOUD_RUN_RUNTIME_SERVICE_ACCOUNT: ${{ vars.CLOUD_RUN_RUNTIME_SERVICE_ACCOUNT }}
+      CLOUD_RUN_SECRET_BINDINGS: ${{ vars.CLOUD_RUN_SECRET_BINDINGS }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@v2
+        with:
+          project_id: ${{ env.GCP_PROJECT_ID }}
+          workload_identity_provider: ${{ env.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ env.GCP_SERVICE_ACCOUNT }}
+      - uses: google-github-actions/setup-gcloud@v2
+      - name: Build and push image
+        shell: bash
+        run: |
+          set -euo pipefail
+          image="${GCP_REGION}-docker.pkg.dev/${GCP_PROJECT_ID}/${ARTIFACT_REGISTRY_REPOSITORY}/${CLOUD_RUN_SERVICE}:${GITHUB_SHA}"
+          gcloud auth configure-docker "${GCP_REGION}-docker.pkg.dev" --quiet
+          docker build --tag "$image" "aheli publication"
+          docker push "$image"
+          echo "IMAGE=$image" >> "$GITHUB_ENV"
+      - name: Deploy to Cloud Run
+        shell: bash
+        run: |
+          set -euo pipefail
+          args=(
+            "$CLOUD_RUN_SERVICE"
+            --image "$IMAGE"
+            --project "$GCP_PROJECT_ID"
+            --region "$GCP_REGION"
+            --platform managed
+            --port 8080
+            --allow-unauthenticated
+            --update-env-vars NODE_ENV=production,PUBLIC_BASE_URL=https://hello-cloud-run-4fn5bpmmya-uc.a.run.app
+            --quiet
+          )
+
+          if [[ -n "$CLOUD_RUN_RUNTIME_SERVICE_ACCOUNT" ]]; then
+            args+=(--service-account "$CLOUD_RUN_RUNTIME_SERVICE_ACCOUNT")
+          fi
+          if [[ -n "$CLOUD_RUN_SECRET_BINDINGS" ]]; then
+            args+=(--update-secrets "$CLOUD_RUN_SECRET_BINDINGS")
+          fi
+
+          gcloud run deploy "${args[@]}"
