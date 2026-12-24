@@ -127,3 +127,21 @@ jobs:
           fi
 
           gcloud run deploy "${args[@]}"
+      - name: Show Cloud Run service URL
+        shell: bash
+        run: |
+          set -euo pipefail
+          service_url="$(gcloud run services describe "$CLOUD_RUN_SERVICE" \
+            --region="$GCP_REGION" \
+            --project="$GCP_PROJECT_ID" \
+            --format="value(status.url)")"
+          if [[ -z "$service_url" ]]; then
+            echo "Cloud Run did not return a service URL." >&2
+            exit 1
+          fi
+          echo "Cloud Run service URL: $service_url"
+          {
+            echo "### Cloud Run deployment"
+            echo
+            echo "[Open deployed service]($service_url)"
+          } >> "$GITHUB_STEP_SUMMARY"
