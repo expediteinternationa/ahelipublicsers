@@ -1,0 +1,148 @@
+name: Cloud Run CI/CD
+
+on:
+  push:
+    branches: [sridev1]
+  pull_request:
+    branches: [sridev1]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    name: Build and Test
+    runs-on: [self-hosted, self-hosted-gcp]
+    defaults:
+      run:
+        working-directory: aheli publication
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: aheli publication/package-lock.json
+      - run: npm ci
+      - run: npm test
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build-and-test
+    runs-on: [self-hosted, self-hosted-gcp]
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      GCP_PROJECT_ID: project-28aa768c-1384-4854-bfe
+      GCP_REGION: us-central1
+      CLOUD_RUN_SERVICE: hello-cloud-run
+      ARTIFACT_REGISTRY_REPOSITORY: cloud-run-source-deploy
+      CLOUD_BUILD_SOURCE_STAGING_DIR: gs://project-28aa768c-1384-4854-bfe_cloudbuild/source
+      GCP_WORKLOAD_IDENTITY_PROVIDER: projects/509404167458/locations/global/workloadIdentityPools/hello-cloud-run-github/providers/github
+      GCP_SERVICE_ACCOUNT: hello-cloud-run-deployer@project-28aa768c-1384-4854-bfe.iam.gserviceaccount.com
+      CLOUD_RUN_RUNTIME_SERVICE_ACCOUNT: ${{ vars.CLOUD_RUN_RUNTIME_SERVICE_ACCOUNT }}
+      CLOUD_RUN_SECRET_BINDINGS: ${{ vars.CLOUD_RUN_SECRET_BINDINGS }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@v2
+        with:
+          project_id: ${{ env.GCP_PROJECT_ID }}
+          workload_identity_provider: ${{ env.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ env.GCP_SERVICE_ACCOUNT }}
+      - uses: google-github-actions/setup-gcloud@v2
+      - name: Build image with Cloud Build
+        shell: bash
+        run: |
+          set -euo pipefail
+          image="${GCP_REGION}-docker.pkg.dev/${GCP_PROJECT_ID}/${ARTIFACT_REGISTRY_REPOSITORY}/${CLOUD_RUN_SERVICE}:${GITHUB_SHA}"
+          build_id="$(gcloud builds submit "aheli publication" \
+            --project="$GCP_PROJECT_ID" \
+            --region="$GCP_REGION" \
+            --gcs-source-staging-dir="$CLOUD_BUILD_SOURCE_STAGING_DIR" \
+            --tag="$image" \
+            --async \
+            --format='value(id)')"
+          if [[ -z "$build_id" ]]; then
+            echo "Cloud Build did not return a build ID." >&2
+            exit 1
+          fi
+
+          echo "Cloud Build ID: $build_id"
+          deadline=$((SECONDS + 1800))
+          while (( SECONDS < deadline )); do
+            build_status="$(gcloud builds describe "$build_id" \
+              --project="$GCP_PROJECT_ID" \
+              --region="$GCP_REGION" \
+              --format='value(status)')"
+            case "$build_status" in
+              SUCCESS)
+                echo "IMAGE=$image" >> "$GITHUB_ENV"
+                exit 0
+                ;;
+              QUEUED|WORKING|PENDING)
+                sleep 5
+                ;;
+              FAILURE|INTERNAL_ERROR|TIMEOUT|CANCELLED|EXPIRED)
+                log_url="$(gcloud builds describe "$build_id" \
+                  --project="$GCP_PROJECT_ID" \
+                  --region="$GCP_REGION" \
+                  --format='value(logUrl)')"
+                echo "Cloud Build $build_id finished with status $build_status." >&2
+                if [[ -n "$log_url" ]]; then
+                  echo "Build logs: $log_url" >&2
+                fi
+                exit 1
+                ;;
+              *)
+                echo "Unexpected Cloud Build status: $build_status" >&2
+                exit 1
+                ;;
+            esac
+          done
+
+          echo "Timed out waiting for Cloud Build $build_id." >&2
+          exit 1
+      - name: Deploy to Cloud Run
+        shell: bash
+        run: |
+          set -euo pipefail
+          args=(
+            "$CLOUD_RUN_SERVICE"
+            --image "$IMAGE"
+            --project "$GCP_PROJECT_ID"
+            --region "$GCP_REGION"
+            --platform managed
+            --port 8080
+            --allow-unauthenticated
+            --update-env-vars NODE_ENV=production,PUBLIC_BASE_URL=https://hello-cloud-run-4fn5bpmmya-uc.a.run.app
+            --quiet
+          )
+
+          if [[ -n "$CLOUD_RUN_RUNTIME_SERVICE_ACCOUNT" ]]; then
+            args+=(--service-account "$CLOUD_RUN_RUNTIME_SERVICE_ACCOUNT")
+          fi
+          if [[ -n "$CLOUD_RUN_SECRET_BINDINGS" ]]; then
+            args+=(--update-secrets "$CLOUD_RUN_SECRET_BINDINGS")
+          fi
+
+          gcloud run deploy "${args[@]}"
+      - name: Show Cloud Run service URL
+        shell: bash
+        run: |
+          set -euo pipefail
+          service_url="$(gcloud run services describe "$CLOUD_RUN_SERVICE" \
+            --region="$GCP_REGION" \
+            --project="$GCP_PROJECT_ID" \
+            --format="value(status.url)")"
+          if [[ -z "$service_url" ]]; then
+            echo "Cloud Run did not return a service URL." >&2
+            exit 1
+          fi
+          echo "Cloud Run service URL: $service_url"
+          {
+            echo "### Cloud Run deployment"
+            echo
+            echo "[Open deployed service]($service_url)"
+          } >> "$GITHUB_STEP_SUMMARY"

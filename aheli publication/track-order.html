@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f1e8">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Track your order — Aaheli Publishers</title>
+    <style>
+      :root { color-scheme: light; --paper: #f7f6f2; --ink: #292a24; --green: #315f48; --red: #aa4636; --muted: #76756c; --line: #ded8cb; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #fff; color: var(--ink); font: 15px/1.6 "Segoe UI", Arial, sans-serif; }
+      header { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 18px max(24px, calc((100% - 1120px) / 2)); border-bottom: 1px solid var(--line); background: var(--paper); }
+      .logo { display: block; width: auto; max-width: 190px; max-height: 48px; }
+      .header-links { display: flex; align-items: center; justify-content: flex-end; gap: 16px; flex-wrap: wrap; }
+      .header-links a { color: var(--red); font-size: 13px; text-decoration: none; }
+      main { width: min(760px, calc(100% - 32px)); margin: 0 auto; padding: 56px 0 80px; }
+      .eyebrow { margin: 0 0 8px; color: var(--red); font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+      h1 { margin: 0; font: 600 clamp(32px, 6vw, 46px)/1.15 Georgia, serif; }
+      .intro { margin: 12px 0 28px; color: var(--muted); }
+      .lookup-card, .result-card { padding: clamp(20px, 5vw, 34px); border: 1px solid var(--line); border-radius: 4px; background: #fbf9f4; }
+      .lookup-form { display: grid; gap: 15px; }
+      .lookup-form label { display: grid; gap: 6px; font-size: 13px; font-weight: 600; }
+      .lookup-form input { width: 100%; min-height: 48px; padding: 10px 12px; border: 1px solid #aaa59a; background: #fff; color: var(--ink); font: inherit; }
+      .lookup-form input:focus { outline: 2px solid var(--green); outline-offset: 1px; }
+      button { min-height: 46px; padding: 0 18px; border: 0; border-radius: 3px; background: var(--green); color: #fff; font: 600 14px "Segoe UI", Arial, sans-serif; cursor: pointer; }
+      button:disabled { opacity: .6; cursor: wait; }
+      .hint, .error, .muted { color: var(--muted); font-size: 13px; }
+      .error { min-height: 20px; margin: 12px 0 0; color: var(--red); }
+      .result-card { margin-top: 24px; }
+      .result-card[hidden] { display: none; }
+      .result-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 18px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+      .result-heading h2 { margin: 0; font: 600 24px Georgia, serif; }
+      .result-heading p { margin: 0; color: var(--muted); font-size: 12px; }
+      .status-line { margin: 18px 0; color: var(--green); font-size: 18px; font-weight: 700; }
+      .payment-note { margin: -10px 0 20px; color: var(--muted); font-size: 13px; }
+      .timeline { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 22px 0 28px; padding: 0; list-style: none; }
+      .timeline li { position: relative; padding-top: 23px; color: var(--muted); font-size: 11px; }
+      .timeline li::before { position: absolute; top: 0; left: 0; width: 12px; height: 12px; border: 2px solid var(--line); border-radius: 50%; background: #fff; content: ""; }
+      .timeline li::after { position: absolute; top: 5px; left: 17px; width: calc(100% - 14px); height: 2px; background: var(--line); content: ""; }
+      .timeline li:last-child::after { display: none; }
+      .timeline li.complete, .timeline li.current { color: var(--green); font-weight: 700; }
+      .timeline li.complete::before, .timeline li.current::before { border-color: var(--green); background: var(--green); }
+      .timeline li.complete::after { background: var(--green); }
+      .items-heading { margin: 0 0 8px; font-size: 14px; }
+      .items { margin: 0; padding-left: 20px; }
+      .items li { padding: 3px 0; }
+      footer { margin-top: 26px; color: var(--muted); font-size: 12px; text-align: center; }
+      footer a { color: var(--green); }
+      @media (max-width: 520px) {
+        header { padding: 15px 16px; }
+        .logo { max-width: 150px; }
+        main { padding-top: 36px; }
+        .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 18px; }
+        .timeline li:nth-child(2)::after { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="/" aria-label="Aaheli Publishers home"><img class="logo" src="https://aahelipublishers.in/assets/images/logo/logo.png" alt="Aaheli Publishers"></a>
+      <nav class="header-links" aria-label="Account options">
+        <a href="/?account=sign-in&amp;returnTo=%2Ftrack-order.html">Sign in</a>
+        <a href="/?account=register&amp;returnTo=%2Ftrack-order.html">Register</a>
+        <a href="/">Back to the bookstore</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">AAHELI PUBLISHERS · KOLKATA</p>
+      <h1>Track your order</h1>
+      <p class="intro">Enter your order ID to see your book order progress.</p>
+      <section class="lookup-card" aria-label="Order lookup">
+        <form class="lookup-form" id="tracking-form">
+          <label for="order-id">Order ID
+            <input id="order-id" name="orderId" value="order_demo_001" autocomplete="off" maxlength="191" required>
+          </label>
+          <p class="hint" id="prefill-note">Demo order ID pre-filled. Replace it with your order ID.</p>
+          <button id="lookup-button" type="submit">Find my order</button>
+        </form>
+        <p class="error" id="lookup-error" role="alert"></p>
+      </section>
+      <section class="result-card" id="tracking-result" aria-live="polite" hidden>
+        <div class="result-heading">
+          <h2>Order progress</h2>
+          <p id="order-created"></p>
+        </div>
+        <p class="status-line" id="current-status"></p>
+        <p class="payment-note" id="payment-note"></p>
+        <ol class="timeline" id="order-timeline" aria-label="Fulfilment progress"></ol>
+        <h3 class="items-heading">Books in this order</h3>
+        <ul class="items" id="order-items"></ul>
+      </section>
+      <footer>Need help? <a href="/contact">Contact Aaheli Publishers</a>.</footer>
+    </main>
+    <script>
+      const form = document.getElementById("tracking-form");
+      const orderIdInput = document.getElementById("order-id");
+      const lookupButton = document.getElementById("lookup-button");
+      const lookupError = document.getElementById("lookup-error");
+      const resultPanel = document.getElementById("tracking-result");
+      const timelineStages = [
+        ["confirmed", "Order confirmed"],
+        ["processing", "Preparing your books"],
+        ["shipped", "Shipped"],
+        ["delivered", "Delivered"]
+      ];
+      const orderIdFromCheckout = new URLSearchParams(window.location.search).get("orderId");
+      if (orderIdFromCheckout) {
+        orderIdInput.value = orderIdFromCheckout.slice(0, 191);
+        document.getElementById("prefill-note").textContent = "Your order ID is filled in. Select “Find my order” to continue.";
+      }
+
+      function renderOrder(order) {
+        const statusIndex = timelineStages.findIndex(([status]) => status === order.fulfillmentStatus);
+        const awaitingPayment = order.paymentStatus !== "paid";
+        const currentStatus = awaitingPayment ? "Payment pending"
+          : timelineStages[Math.max(statusIndex, 0)][1];
+        document.getElementById("current-status").textContent = currentStatus;
+        document.getElementById("payment-note").textContent = awaitingPayment
+          ? "Your payment has not been confirmed yet. Order preparation begins after payment is verified."
+          : "Payment confirmed.";
+        const createdAt = new Date(order.createdAt);
+        document.getElementById("order-created").textContent = Number.isNaN(createdAt.getTime())
+          ? `Order ${order.id}`
+          : `Order ${order.id} · ${createdAt.toLocaleString()}`;
+
+        const timeline = document.getElementById("order-timeline");
+        timeline.replaceChildren();
+        timelineStages.forEach(([status, label], index) => {
+          const item = document.createElement("li");
+          item.textContent = label;
+          if (!awaitingPayment && index < statusIndex) item.classList.add("complete");
+          if (!awaitingPayment && index === statusIndex) {
+            item.classList.add("current");
+            item.setAttribute("aria-current", "step");
+          }
+          timeline.append(item);
+        });
+
+        const items = document.getElementById("order-items");
+        items.replaceChildren();
+        for (const book of order.items) {
+          const item = document.createElement("li");
+          item.textContent = `${book.title} · Qty ${book.quantity}`;
+          items.append(item);
+        }
+        resultPanel.hidden = false;
+      }
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        lookupError.textContent = "";
+        resultPanel.hidden = true;
+        lookupButton.disabled = true;
+        try {
+          const formData = new FormData(form);
+          const response = await fetch("/api/order-tracking", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              orderId: formData.get("orderId")
+            })
+          });
+          const result = await response.json();
+          if (!response.ok) throw new Error(result.error || "Unable to find your order.");
+          renderOrder(result.order);
+        } catch (error) {
+          lookupError.textContent = error.message || "Unable to find your order. Please try again.";
+        } finally {
+          lookupButton.disabled = false;
+        }
+      });
+    </script>
+  </body>
+</html>

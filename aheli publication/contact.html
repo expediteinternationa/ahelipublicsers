@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fffefa">
+    <title>Contact Aaheli Publishers</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/contact.js" defer></script>
+  </head>
+  <body class="contact-page">
+    <header class="contact-page-header">
+      <a class="contact-page-brand" href="/">Aaheli Publishers</a>
+      <a class="contact-page-home" href="/">Back to books <span aria-hidden="true">↗</span></a>
+    </header>
+    <main class="contact-page-main">
+      <p class="shop-kicker"><span class="kicker-spark">✳</span> AAHELI PUBLISHERS · KOLKATA</p>
+      <h1>Contact us</h1>
+      <p class="contact-page-intro">We’re here to help with your order, payments, book availability, or account.</p>
+      <aside class="contact-safety-note">
+        <strong>We care about your safety.</strong>
+        <span>Never pay anyone who contacts you about a free gift. For an order update, use our <a href="/track-order.html">order tracking page</a>.</span>
+      </aside>
+      <form class="publisher-contact-form" id="contact-form">
+        <label>
+          <span>First Name <b aria-hidden="true">*</b></span>
+          <input name="firstName" type="text" autocomplete="given-name" maxlength="100" required>
+        </label>
+        <label>
+          <span>Last Name <b aria-hidden="true">*</b></span>
+          <input name="lastName" type="text" autocomplete="family-name" maxlength="100" required>
+        </label>
+        <label>
+          <span>Email Address <b aria-hidden="true">*</b></span>
+          <input name="email" type="email" autocomplete="email" maxlength="254" required>
+        </label>
+        <label>
+          <span>Phone Number <b aria-hidden="true">*</b></span>
+          <input name="phone" type="tel" autocomplete="tel" maxlength="32" required>
+        </label>
+        <label class="contact-query-field">
+          <span>Query Related to <b aria-hidden="true">*</b></span>
+          <select name="queryRelated" required>
+            <option value="" selected disabled>Select</option>
+            <option>Order / Delivery</option>
+            <option>Payments / Refund</option>
+            <option>Books Availability</option>
+            <option>Account / Login</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label class="contact-description-field">
+          <span>Description <b aria-hidden="true">*</b></span>
+          <textarea name="description" rows="5" maxlength="5000" required></textarea>
+        </label>
+        <button class="contact-submit-button" type="submit">Send message</button>
+        <p class="contact-form-message" id="contact-message" role="status" aria-live="polite"></p>
+      </form>
+      <p class="contact-page-email">You can also email <a href="mailto:aahelipublishers04@gmail.com">aahelipublishers04@gmail.com</a>.</p>
+    </main>
+    <footer class="contact-page-footer">
+      <span>Aaheli Publishers · Kolkata</span>
+      <a href="/">Return to the bookstore</a>
+    </footer>
+  </body>
+</html>

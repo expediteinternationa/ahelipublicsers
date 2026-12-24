@@ -1,0 +1,14 @@
+{
+  "name": "aaheli-publishers-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Online bookstore for Aaheli Publishers",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/server.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "pg": "^8.16.3"
+  }
+}
