@@ -37,7 +37,7 @@ Configure these optional GitHub repository **Actions variables**:
 | `CLOUD_RUN_RUNTIME_SERVICE_ACCOUNT` | (Recommended) Service account used by the running Cloud Run service |
 | `CLOUD_RUN_SECRET_BINDINGS` | Comma-separated environment-to-Secret-Manager bindings; see below |
 
-One-time GCP setup must be done by a project administrator. Enable the Cloud Run, Cloud Build, Artifact Registry, IAM Credentials, and Secret Manager APIs, create the Artifact Registry repository, and grant the required identities access. The workflow deployer needs `roles/iam.workloadIdentityUser` binding from GitHub, `roles/cloudbuild.builds.editor`, `roles/serviceusage.serviceUsageConsumer`, and `roles/run.admin` on the project, `roles/iam.serviceAccountUser` on the runtime service account, and bucket-scoped `roles/storage.objectAdmin` on the source bucket. The Cloud Build execution service account needs bucket-scoped `roles/storage.objectViewer` on the source bucket and repository-scoped `roles/artifactregistry.writer`. The runtime service account needs `roles/secretmanager.secretAccessor` on each secret used by the service.
+One-time GCP setup must be done by a project administrator. Enable the Cloud Run, Cloud Build, Artifact Registry, IAM Credentials, and Secret Manager APIs, create the Artifact Registry repository, and grant the required identities access. The workflow deployer needs `roles/iam.workloadIdentityUser` binding from GitHub, `roles/cloudbuild.builds.editor`, `roles/serviceusage.serviceUsageConsumer`, `roles/run.admin`, and `roles/logging.viewer` on the project, `roles/iam.serviceAccountUser` on the runtime service account, and bucket-scoped `roles/storage.objectAdmin` on the source bucket. The Cloud Build execution service account needs bucket-scoped `roles/storage.objectViewer` on the source bucket and repository-scoped `roles/artifactregistry.writer`. The runtime service account needs `roles/secretmanager.secretAccessor` on each secret used by the service.
 
 Run these commands as a project administrator. The latest build log confirms the default staging bucket exists. If the Artifact Registry repository already exists, skip its create command:
 
@@ -53,6 +53,10 @@ gcloud artifacts repositories create cloud-run-source-deploy --repository-format
 gcloud projects add-iam-policy-binding $projectId `
   --member="serviceAccount:$deployer" `
   --role="roles/serviceusage.serviceUsageConsumer"
+
+gcloud projects add-iam-policy-binding $projectId `
+  --member="serviceAccount:$deployer" `
+  --role="roles/logging.viewer"
 
 gcloud storage buckets add-iam-policy-binding $bucket `
   --member="serviceAccount:$deployer" `
