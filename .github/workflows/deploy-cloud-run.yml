@@ -38,6 +38,7 @@ jobs:
       GCP_REGION: us-central1
       CLOUD_RUN_SERVICE: hello-cloud-run
       ARTIFACT_REGISTRY_REPOSITORY: cloud-run-source-deploy
+      CLOUD_BUILD_SOURCE_STAGING_DIR: gs://project-28aa768c-1384-4854-bfe_cloudbuild/source
       GCP_WORKLOAD_IDENTITY_PROVIDER: projects/509404167458/locations/global/workloadIdentityPools/hello-cloud-run-github/providers/github
       GCP_SERVICE_ACCOUNT: hello-cloud-run-deployer@project-28aa768c-1384-4854-bfe.iam.gserviceaccount.com
       CLOUD_RUN_RUNTIME_SERVICE_ACCOUNT: ${{ vars.CLOUD_RUN_RUNTIME_SERVICE_ACCOUNT }}
@@ -58,6 +59,7 @@ jobs:
           gcloud builds submit "aheli publication" \
             --project="$GCP_PROJECT_ID" \
             --region="$GCP_REGION" \
+            --gcs-source-staging-dir="$CLOUD_BUILD_SOURCE_STAGING_DIR" \
             --tag="$image"
           echo "IMAGE=$image" >> "$GITHUB_ENV"
       - name: Deploy to Cloud Run
