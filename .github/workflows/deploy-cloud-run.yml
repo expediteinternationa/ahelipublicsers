@@ -11,7 +11,7 @@ permissions:
   contents: read
 
 jobs:
-  test:
+  Build and Test:
     runs-on: [self-hosted, self-hosted-gcp]
     defaults:
       run:
@@ -28,7 +28,7 @@ jobs:
 
   deploy:
     if: github.event_name != 'pull_request'
-    needs: test
+    needs: Build and Test
     runs-on: [self-hosted, self-hosted-gcp]
     permissions:
       contents: read
