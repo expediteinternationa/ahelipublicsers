@@ -1,0 +1,60 @@
+name: Apply Cloud Run infrastructure
+
+on:
+  push:
+    branches:
+      - infra
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: [self-hosted, self-hosted-gcp]
+    concurrency:
+      group: terraform-infra-state
+      cancel-in-progress: false
+    env:
+      TF_VAR_project_id: project-28aa768c-1384-4854-bfe
+      TF_VAR_region: ${{ vars.GCP_REGION }}
+      TF_VAR_github_repository: ${{ github.repository }}
+      TF_VAR_github_branch: infra
+      TF_IN_AUTOMATION: "true"
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Authenticate to Google Cloud
+        id: auth
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_DEPLOYER_SERVICE_ACCOUNT }}
+
+      - name: Set up Google Cloud CLI
+        uses: google-github-actions/setup-gcloud@v2
+
+      - name: Set up Terraform
+        uses: hashicorp/setup-terraform@v3
+
+      - name: Initialize Terraform
+        run: terraform -chdir=infra init
+
+      - name: Apply infrastructure
+        run: terraform -chdir=infra apply -auto-approve
+
+      - name: Commit Terraform state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add infra/terraform.tfstate
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Terraform state [skip ci]"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Show service URL
+        run: terraform -chdir=infra output cloud_run_url
